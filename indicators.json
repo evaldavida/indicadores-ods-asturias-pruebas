@@ -1,0 +1,2409 @@
+[
+  {
+    "goal": {
+      "id": "1",
+      "title": "Poner fin a la pobreza en todas sus formas y en todo el mundo",
+      "indicators": [
+        
+        {
+          "id": "1-2-1-a",
+          "title": "Proporción de personas en riesgo de pobreza relativa, considerando el umbral nacional de pobreza",
+          "description": "Proporción de personas en riesgo de pobreza relativa, considerando el umbral nacional de pobreza",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/1-2-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "1-2-1-b",
+          "title": "Proporción de personas en riesgo de pobreza relativa, considerando el umbral autonómico de pobreza",
+          "description": "Proporción de personas en riesgo de pobreza relativa, considerando el umbral autonómico de pobreza",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/1-2-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "1-2-1-c",
+          "title": "Proporción de personas en riesgo de pobreza relativa con alquiler imputado, considerando el umbral nacional de pobreza",
+          "description": "Proporción de personas en riesgo de pobreza relativa con alquiler imputado, considerando el umbral nacional de pobreza",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/1-2-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "1-2-1-d",
+          "title": "Proporción de personas en riesgo de pobreza relativa con alquiler imputado, considerando el umbral autonómico de pobreza",
+          "description": "Proporción de personas en riesgo de pobreza relativa con alquiler imputado, considerando el umbral autonómico de pobreza",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/1-2-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "1-2-2-a",
+          "title": "Proporción de personas en riesgo de pobreza o exclusión social: indicador AROPE, considerando el umbral nacional de pobreza",
+          "description": "Proporción de personas en riesgo de pobreza o exclusión social: indicador AROPE, considerando el umbral nacional de pobreza",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/1-2-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "1-2-2-b",
+          "title": "Proporción de personas en riesgo de pobreza o exclusión social: indicador AROPE, considerando el umbral autonómico de pobreza",
+          "description": "Proporción de personas en riesgo de pobreza o exclusión social: indicador AROPE, considerando el umbral autonómico de pobreza",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/1-2-2-b",
+          "status": "complete"
+        },
+        {
+          "id": "1-2-2-c",
+          "title": "Proporción de personas en situación de carencia material y social severa",
+          "description": "Proporción de personas en situación de carencia material y social severa",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/1-2-2-c",
+          "status": "complete"
+        },
+        {
+          "id": "1-2-2-d",
+          "title": "Proporción de personas viviendo en hogares con baja intensidad de trabajo",
+          "description": "Proporción de personas viviendo en hogares con baja intensidad de trabajo",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/1-2-2-d",
+          "status": "complete"
+        },
+        {
+          "id": "1-3-1-c",
+          "title": "Tasa de cobertura de las prestaciones por desempleo",
+          "description": "Tasa de cobertura de las prestaciones por desempleo",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/1-3-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "1-4-1-a",
+          "title": "Proporción de viviendas principales con acceso a agua corriente",
+          "description": "Proporción de viviendas principales con acceso a agua corriente",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/1-4-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "1-4-1-b",
+          "title": "Proporción de viviendas principales que disponen de cuarto de aseo con inodoro",
+          "description": "Proporción de viviendas principales que disponen de cuarto de aseo con inodoro",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/1-4-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "1-4-1-c",
+          "title": "Proporción de viviendas principales que disponen de baño o ducha",
+          "description": "Proporción de viviendas principales que disponen de baño o ducha",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/1-4-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "1-5-1-a",
+          "title": "Número de personas muertas directamente atribuido a desastres por cada 100.000 habitantes",
+          "description": "Número de personas muertas directamente atribuido a desastres por cada 100.000 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/1-5-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "1-5-2-a",
+          "title": "Indemnizaciones por daños personales, pérdidas pecuniarias y daños de bienes pagadas o provisionadas en proporción al PIB",
+          "description": "Indemnizaciones por daños personales, pérdidas pecuniarias y daños de bienes pagadas o provisionadas en proporción al PIB",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/1-5-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "1-a-2-a",
+          "title": "Proporción del gasto de las administraciones públicas autonómicas que se dedica a educación",
+          "description": "Proporción del gasto de las administraciones públicas autonómicas que se dedica a educación",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/1-a-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "1-a-2-b",
+          "title": "Proporción del gasto de las administraciones públicas autonómicas que se dedica a salud",
+          "description": "Proporción del gasto de las administraciones públicas autonómicas que se dedica a salud",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/1-a-2-b",
+          "status": "complete"
+        }]
+    }
+  },
+  {
+    "goal": {
+      "id": "2",
+      "title": "Poner fin al hambre, lograr la seguridad alimentaria y la mejora de la nutrición y promover la agricultura sostenible",
+      "indicators": [
+        
+        {
+          "id": "2-2-2-a",
+          "title": "Proporción de menores entre 2 y 17 años con obesidad, sobrepeso o peso insuficiente",
+          "description": "Proporción de menores entre 2 y 17 años con obesidad, sobrepeso o peso insuficiente",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/2-2-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "2-4-1-a",
+          "title": "Proporción de la superficie agrícola en que se practica una agricultura productiva y sostenible",
+          "description": "Proporción de la superficie agrícola en que se practica una agricultura productiva y sostenible",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/2-4-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "2-4-1-b",
+          "title": "Emisiones de amoníaco de la agricultura y ganadería",
+          "description": "Emisiones de amoníaco de la agricultura y ganadería",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/2-4-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "2-4-1-c",
+          "title": "Emisiones de amoníaco por hectárea de la agricultura y ganadería",
+          "description": "Emisiones de amoníaco por hectárea de la agricultura y ganadería",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/2-4-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "2-4-1-e",
+          "title": "Proporción de la superficie agrícola donde se ha alcanzado un nivel de productividad deseable o aceptable",
+          "description": "Proporción de la superficie agrícola donde se ha alcanzado un nivel de productividad deseable o aceptable",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/2-4-1-e",
+          "status": "complete"
+        },
+        {
+          "id": "2-4-1-f",
+          "title": "Proporción de la superficie agrícola donde se ha alcanzado un nivel de rentabilidad deseable o aceptable",
+          "description": "Proporción de la superficie agrícola donde se ha alcanzado un nivel de rentabilidad deseable o aceptable",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/2-4-1-f",
+          "status": "complete"
+        },
+        {
+          "id": "2-4-1-h",
+          "title": "Índice de salarios agrarios",
+          "description": "Índice de salarios agrarios",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/2-4-1-h",
+          "status": "complete"
+        },
+        {
+          "id": "2-a-1-a",
+          "title": "Valor añadido de la agricultura en proporción al PIB",
+          "description": "Valor añadido de la agricultura en proporción al PIB",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/2-a-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "2-c-1-a",
+          "title": "Índice de precios de los alimentos",
+          "description": "Índice de precios de los alimentos",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/2-c-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "2-c-1-b",
+          "title": "Índice de precios del pan y los cereales",
+          "description": "Índice de precios del pan y los cereales",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/2-c-1-b",
+          "status": "complete"
+        }]
+    }
+  },
+  {
+    "goal": {
+      "id": "3",
+      "title": "Garantizar una vida sana y promover el bienestar de todos a todas las edades",
+      "indicators": [
+        
+        {
+          "id": "3-1-1-a",
+          "title": "Tasa de mortalidad materna",
+          "description": "Tasa de mortalidad materna",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-1-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-1-2-a",
+          "title": "Proporción de partos atendidos por personal sanitario especializado",
+          "description": "Proporción de partos atendidos por personal sanitario especializado",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-1-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-2-1-a",
+          "title": "Tasa de mortalidad de los menores de 5 años",
+          "description": "Tasa de mortalidad de los menores de 5 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-2-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-2-2-a",
+          "title": "Tasa de mortalidad neonatal",
+          "description": "Tasa de mortalidad neonatal",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-2-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-3-1-a",
+          "title": "Incidencia de los nuevos diagnósticos de VIH",
+          "description": "Incidencia de los nuevos diagnósticos de VIH",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-3-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-3-2-a",
+          "title": "Incidencia de la tuberculosis",
+          "description": "Incidencia de la tuberculosis",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-3-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-3-3-a",
+          "title": "Incidencia de la malaria",
+          "description": "Incidencia de la malaria",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-3-3-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-3-4-a",
+          "title": "Incidencia de la hepatitis B",
+          "description": "Incidencia de la hepatitis B",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-3-4-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-4-1-a",
+          "title": "Tasa de mortalidad atribuida a las enfermedades cardiovasculares",
+          "description": "Tasa de mortalidad atribuida a las enfermedades cardiovasculares",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-4-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-4-1-b",
+          "title": "Tasa de mortalidad atribuida al cáncer",
+          "description": "Tasa de mortalidad atribuida al cáncer",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-4-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "3-4-1-c",
+          "title": "Tasa de mortalidad atribuida a la diabetes",
+          "description": "Tasa de mortalidad atribuida a la diabetes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-4-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "3-4-1-d",
+          "title": "Tasa de mortalidad atribuida a las enfermedades respiratorias crónicas",
+          "description": "Tasa de mortalidad atribuida a las enfermedades respiratorias crónicas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-4-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "3-4-2-a",
+          "title": "Tasa de mortalidad por suicidio",
+          "description": "Tasa de mortalidad por suicidio",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-4-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-5-1-a",
+          "title": "Número de admisiones a tratamiento por abuso o dependencia de drogas ilegales por cada 100.000 habitantes",
+          "description": "Número de admisiones a tratamiento por abuso o dependencia de drogas ilegales por cada 100.000 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-5-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-5-1-d",
+          "title": "Número de admisiones a tratamiento por abuso o dependencia de alcohol por cada 100.000 habitantes",
+          "description": "Número de admisiones a tratamiento por abuso o dependencia de alcohol por cada 100.000 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-5-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "3-5-2-a",
+          "title": "Consumo anual de alcohol registrado en litros de alcohol puro por persona de 15 y más años",
+          "description": "Consumo anual de alcohol registrado en litros de alcohol puro por persona de 15 y más años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-5-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-6-1-a",
+          "title": "Tasa de mortalidad por lesiones debidas a accidentes de tráfico",
+          "description": "Tasa de mortalidad por lesiones debidas a accidentes de tráfico",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-6-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-7-1-a",
+          "title": "Proporción de mujeres entre 18 y 49 años, casadas con un hombre o con pareja masculina, que cubren sus necesidades de planificación familiar con métodos modernos",
+          "description": "Proporción de mujeres entre 18 y 49 años, casadas con un hombre o con pareja masculina, que cubren sus necesidades de planificación familiar con métodos modernos",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-7-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-7-2-a",
+          "title": "Tasa de fecundidad de las adolescentes entre 10 y 14 años por cada 1.000 mujeres de ese grupo de edad",
+          "description": "Tasa de fecundidad de las adolescentes entre 10 y 14 años por cada 1.000 mujeres de ese grupo de edad",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-7-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-7-2-b",
+          "title": "Tasa de fecundidad de las adolescentes entre 15 y 19 años por cada 1.000 mujeres de ese grupo de edad",
+          "description": "Tasa de fecundidad de las adolescentes entre 15 y 19 años por cada 1.000 mujeres de ese grupo de edad",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-7-2-b",
+          "status": "complete"
+        },
+        {
+          "id": "3-8-1-a",
+          "title": "Proporción de personas de 16 y más años con necesidad insatisfecha de atención médica",
+          "description": "Proporción de personas de 16 y más años con necesidad insatisfecha de atención médica",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-8-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-8-1-b",
+          "title": "Proporción de personas de 16 y más años con estado de salud percibido bueno o muy bueno",
+          "description": "Proporción de personas de 16 y más años con estado de salud percibido bueno o muy bueno",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-8-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "3-8-2-a",
+          "title": "Proporción de personas que viven en hogares con grandes gastos sanitarios, superiores al 10% del gasto total del hogar",
+          "description": "Proporción de personas que viven en hogares con grandes gastos sanitarios, superiores al 10% del gasto total del hogar",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-8-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-9-3-a",
+          "title": "Tasa de mortalidad atribuida a intoxicaciones involuntarias",
+          "description": "Tasa de mortalidad atribuida a intoxicaciones involuntarias",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-9-3-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-a-1-a",
+          "title": "Proporción de personas de 15 y más años que fuman a diario",
+          "description": "Proporción de personas de 15 y más años que fuman a diario",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-a-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-b-1-a",
+          "title": "Cobertura de vacunación de recuerdo contra difteria, tétanos y tosferina en la población infantil",
+          "description": "Cobertura de vacunación de recuerdo contra difteria, tétanos y tosferina en la población infantil",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-b-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-b-1-b",
+          "title": "Cobertura de vacunación de recuerdo contra neumococo en la población infantil",
+          "description": "Cobertura de vacunación de recuerdo contra neumococo en la población infantil",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-b-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "3-b-1-c",
+          "title": "Cobertura de vacunación de segunda dosis contra sarampión, rubéola y parotiditis en la población infantil",
+          "description": "Cobertura de vacunación de segunda dosis contra sarampión, rubéola y parotiditis en la población infantil",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-b-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "3-b-1-d",
+          "title": "Cobertura de vacunación de segunda dosis contra papiloma humano en las adolescentes",
+          "description": "Cobertura de vacunación de segunda dosis contra papiloma humano en las adolescentes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-b-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "3-c-1-a",
+          "title": "Número de personas colegiadas en medicina por cada 10.000 habitantes",
+          "description": "Número de personas colegiadas en medicina por cada 10.000 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-c-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "3-c-1-b",
+          "title": "Número de personas colegiadas en enfermería por cada 10.000 habitantes",
+          "description": "Número de personas colegiadas en enfermería por cada 10.000 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-c-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "3-c-1-c",
+          "title": "Número de personas colegiadas en odontología y estomatología por cada 10.000 habitantes",
+          "description": "Número de personas colegiadas en odontología y estomatología por cada 10.000 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-c-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "3-c-1-d",
+          "title": "Número de personas colegiadas en farmacia por cada 10.000 habitantes",
+          "description": "Número de personas colegiadas en farmacia por cada 10.000 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/3-c-1-d",
+          "status": "complete"
+        }]
+    }
+  },
+  {
+    "goal": {
+      "id": "4",
+      "title": "Garantizar una educación inclusiva y equitativa de calidad y promover oportunidades de aprendizaje permanente para todos",
+      "indicators": [
+        
+        {
+          "id": "4-1-1-a",
+          "title": "Proporción de personas de 15 años que han alcanzado al menos el nivel 2 de competencia en lectura",
+          "description": "Proporción de personas de 15 años que han alcanzado al menos el nivel 2 de competencia en lectura",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-1-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "4-1-1-d",
+          "title": "Proporción de personas de 15 años que han alcanzado al menos el nivel 2 de competencia en matemáticas",
+          "description": "Proporción de personas de 15 años que han alcanzado al menos el nivel 2 de competencia en matemáticas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-1-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "4-1-2-a",
+          "title": "Proporción de personas entre 18 y 20 años que han completado al menos la primera etapa de enseñanza secundaria",
+          "description": "Proporción de personas entre 18 y 20 años que han completado al menos la primera etapa de enseñanza secundaria",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-1-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "4-1-2-d",
+          "title": "Proporción de personas entre 20 y 22 años que han completado al menos la segunda etapa de enseñanza secundaria",
+          "description": "Proporción de personas entre 20 y 22 años que han completado al menos la segunda etapa de enseñanza secundaria",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-1-2-d",
+          "status": "complete"
+        },
+        {
+          "id": "4-2-2-a",
+          "title": "Tasa neta de escolarización a los 5 años",
+          "description": "Tasa neta de escolarización a los 5 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-2-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "4-3-1-a",
+          "title": "Proporción de personas entre 18 y 64 años que han realizado actividades educativas en los últimos 12 meses",
+          "description": "Proporción de personas entre 18 y 64 años que han realizado actividades educativas en los últimos 12 meses",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-3-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "4-3-1-b",
+          "title": "Proporción de personas entre 15 y 64 años que han realizado estudios o formación en las últimas cuatro semanas",
+          "description": "Proporción de personas entre 15 y 64 años que han realizado estudios o formación en las últimas cuatro semanas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-3-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "4-3-1-c",
+          "title": "Proporción de personas entre 15 y 24 años que han realizado estudios o formación en las últimas cuatro semanas",
+          "description": "Proporción de personas entre 15 y 24 años que han realizado estudios o formación en las últimas cuatro semanas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-3-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "4-3-1-d",
+          "title": "Proporción de personas entre 25 y 64 años que han realizado estudios o formación en las últimas cuatro semanas",
+          "description": "Proporción de personas entre 25 y 64 años que han realizado estudios o formación en las últimas cuatro semanas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-3-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "4-3-1-e",
+          "title": "Proporción de personas entre 25 y 34 años con estudios superiores",
+          "description": "Proporción de personas entre 25 y 34 años con estudios superiores",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-3-1-e",
+          "status": "complete"
+        },
+        {
+          "id": "4-3-1-h",
+          "title": "Proporción de personas entre 18 y 24 años que han abandonado tempranamente la educación",
+          "description": "Proporción de personas entre 18 y 24 años que han abandonado tempranamente la educación",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-3-1-h",
+          "status": "complete"
+        },
+        {
+          "id": "4-4-1-a",
+          "title": "Proporción de personas entre 16 y 74 años que han utilizado alguna habilidad informática",
+          "description": "Proporción de personas entre 16 y 74 años que han utilizado alguna habilidad informática",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-4-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "4-4-1-b",
+          "title": "Proporción de personas entre 16 y 24 años que han utilizado alguna habilidad informática",
+          "description": "Proporción de personas entre 16 y 24 años que han utilizado alguna habilidad informática",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-4-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "4-4-1-c",
+          "title": "Proporción de personas entre 25 y 74 años que han utilizado alguna habilidad informática",
+          "description": "Proporción de personas entre 25 y 74 años que han utilizado alguna habilidad informática",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-4-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "4-5-1-a",
+          "title": "Índice de paridad entre mujeres y hombres de la población entre 18 y 64 años que ha realizado actividades educativas en los últimos 12 meses",
+          "description": "Índice de paridad entre mujeres y hombres de la población entre 18 y 64 años que ha realizado actividades educativas en los últimos 12 meses",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-5-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "4-5-1-b",
+          "title": "Índice de paridad entre personas pertenecientes a hogares que se encuentran en el nivel de ingresos inferior y superior de la población entre 18 y 64 años que ha realizado actividades educativas en los últimos 12 meses",
+          "description": "Índice de paridad entre personas pertenecientes a hogares que se encuentran en el nivel de ingresos inferior y superior de la población entre 18 y 64 años que ha realizado actividades educativas en los últimos 12 meses",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-5-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "4-5-1-c",
+          "title": "Índice de paridad entre personas con y sin limitaciones por problemas de salud de la población entre 18 y 64 años que ha realizado actividades educativas en los últimos 12 meses",
+          "description": "Índice de paridad entre personas con y sin limitaciones por problemas de salud de la población entre 18 y 64 años que ha realizado actividades educativas en los últimos 12 meses",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-5-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "4-5-1-d",
+          "title": "Índice de paridad entre mujeres y hombres de la población entre 15 y 64 años que ha realizado estudios o formación en las últimas cuatro semanas",
+          "description": "Índice de paridad entre mujeres y hombres de la población entre 15 y 64 años que ha realizado estudios o formación en las últimas cuatro semanas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-5-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "4-5-1-e",
+          "title": "Índice de paridad entre personas residentes en municipios de menos de 10.000 habitantes y residentes en municipios de más de 10.000 habitantes de la población entre 15 y 64 años que ha realizado estudios o formación en las últimas cuatro semanas",
+          "description": "Índice de paridad entre personas residentes en municipios de menos de 10.000 habitantes y residentes en municipios de más de 10.000 habitantes de la población entre 15 y 64 años que ha realizado estudios o formación en las últimas cuatro semanas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-5-1-e",
+          "status": "complete"
+        },
+        {
+          "id": "4-6-1-a",
+          "title": "Proporción de personas entre 16 y 65 años que han alcanzado al menos el nivel 2 de competencia en la escala de comprensión lectora",
+          "description": "Proporción de personas entre 16 y 65 años que han alcanzado al menos el nivel 2 de competencia en la escala de comprensión lectora",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-6-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "4-6-1-d",
+          "title": "Proporción de personas entre 16 y 65 años que han alcanzado al menos el nivel 2 de competencia en la escala de matemáticas",
+          "description": "Proporción de personas entre 16 y 65 años que han alcanzado al menos el nivel 2 de competencia en la escala de matemáticas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-6-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "4-a-1-a",
+          "title": "Proporción de centros educativos no universitarios con acceso a electricidad",
+          "description": "Proporción de centros educativos no universitarios con acceso a electricidad",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-a-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "4-a-1-b",
+          "title": "Proporción de centros educativos no universitarios con acceso a suministro básico de agua potable",
+          "description": "Proporción de centros educativos no universitarios con acceso a suministro básico de agua potable",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-a-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "4-a-1-c",
+          "title": "Proporción de centros educativos no universitarios con acceso a instalaciones de saneamiento básicas separadas por sexo",
+          "description": "Proporción de centros educativos no universitarios con acceso a instalaciones de saneamiento básicas separadas por sexo",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-a-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "4-a-1-d",
+          "title": "Proporción de centros educativos no universitarios con acceso a instalaciones básicas para el lavado de manos",
+          "description": "Proporción de centros educativos no universitarios con acceso a instalaciones básicas para el lavado de manos",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-a-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "4-a-1-e",
+          "title": "Proporción de aulas habituales de clase con conexión a Internet en centros educativos no universitarios",
+          "description": "Proporción de aulas habituales de clase con conexión a Internet en centros educativos no universitarios",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-a-1-e",
+          "status": "complete"
+        },
+        {
+          "id": "4-a-1-f",
+          "title": "Alumnado medio por ordenador destinado a tareas de enseñanza y aprendizaje en centros educativos no universitarios",
+          "description": "Alumnado medio por ordenador destinado a tareas de enseñanza y aprendizaje en centros educativos no universitarios",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-a-1-f",
+          "status": "complete"
+        },
+        {
+          "id": "4-a-1-g",
+          "title": "Proporción de centros educativos no universitarios con conexión a Internet",
+          "description": "Proporción de centros educativos no universitarios con conexión a Internet",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-a-1-g",
+          "status": "complete"
+        },
+        {
+          "id": "4-c-1-a",
+          "title": "Proporción del profesorado de educación preescolar que ha recibido al menos la mínima formación docente exigida para impartir enseñanza a ese nivel educativo",
+          "description": "Proporción del profesorado de educación preescolar que ha recibido al menos la mínima formación docente exigida para impartir enseñanza a ese nivel educativo",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-c-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "4-c-1-b",
+          "title": "Proporción del profesorado de educación primaria que ha recibido al menos la mínima formación docente exigida para impartir enseñanza a ese nivel educativo",
+          "description": "Proporción del profesorado de educación primaria que ha recibido al menos la mínima formación docente exigida para impartir enseñanza a ese nivel educativo",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-c-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "4-c-1-c",
+          "title": "Proporción del profesorado de educación secundaria inferior que ha recibido al menos la mínima formación docente exigida para impartir enseñanza a ese nivel educativo",
+          "description": "Proporción del profesorado de educación secundaria inferior que ha recibido al menos la mínima formación docente exigida para impartir enseñanza a ese nivel educativo",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-c-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "4-c-1-d",
+          "title": "Proporción del profesorado de educación secundaria superior que ha recibido al menos la mínima formación docente exigida para impartir enseñanza a ese nivel educativo",
+          "description": "Proporción del profesorado de educación secundaria superior que ha recibido al menos la mínima formación docente exigida para impartir enseñanza a ese nivel educativo",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/4-c-1-d",
+          "status": "complete"
+        }]
+    }
+  },
+  {
+    "goal": {
+      "id": "5",
+      "title": "Lograr la igualdad de género y empoderar a todas las mujeres y las niñas",
+      "indicators": [
+        
+        {
+          "id": "5-1-1-a",
+          "title": "Existencia de marcos jurídicos para promover, reforzar y supervisar la igualdad de género: marco legal global y vida pública",
+          "description": "Existencia de marcos jurídicos para promover, reforzar y supervisar la igualdad de género: marco legal global y vida pública",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-1-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "5-1-1-b",
+          "title": "Existencia de marcos jurídicos para promover, reforzar y supervisar la igualdad de género: violencia contra la mujer",
+          "description": "Existencia de marcos jurídicos para promover, reforzar y supervisar la igualdad de género: violencia contra la mujer",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-1-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "5-1-1-c",
+          "title": "Existencia de marcos jurídicos para promover, reforzar y supervisar la igualdad de género: empleo y subsidios económicos",
+          "description": "Existencia de marcos jurídicos para promover, reforzar y supervisar la igualdad de género: empleo y subsidios económicos",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-1-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "5-1-1-d",
+          "title": "Existencia de marcos jurídicos para promover, reforzar y supervisar la igualdad de género: matrimonio y familia",
+          "description": "Existencia de marcos jurídicos para promover, reforzar y supervisar la igualdad de género: matrimonio y familia",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-1-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "5-3-1-a",
+          "title": "Proporción de mujeres de 16 y 17 años que han contraído matrimonio con un hombre",
+          "description": "Proporción de mujeres de 16 y 17 años que han contraído matrimonio con un hombre",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-3-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "5-4-1-a",
+          "title": "Tiempo dedicado al hogar y familia en un día promedio",
+          "description": "Tiempo dedicado al hogar y familia en un día promedio",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-4-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "5-5-1-a",
+          "title": "Proporción de escaños ocupados por mujeres en los parlamentos autonómicos",
+          "description": "Proporción de escaños ocupados por mujeres en los parlamentos autonómicos",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-5-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "5-5-1-b",
+          "title": "Proporción de consejerías ocupadas por mujeres en los gobiernos autonómicos",
+          "description": "Proporción de consejerías ocupadas por mujeres en los gobiernos autonómicos",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-5-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "5-5-1-c",
+          "title": "Proporción de alcaldías ocupadas por mujeres en los gobiernos locales",
+          "description": "Proporción de alcaldías ocupadas por mujeres en los gobiernos locales",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-5-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "5-5-1-d",
+          "title": "Proporción de concejalías ocupadas por mujeres en los gobiernos locales",
+          "description": "Proporción de concejalías ocupadas por mujeres en los gobiernos locales",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-5-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "5-5-2-a",
+          "title": "Proporción de mujeres en cargos directivos",
+          "description": "Proporción de mujeres en cargos directivos",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-5-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "5-5-2-b",
+          "title": "Proporción de mujeres en alta dirección",
+          "description": "Proporción de mujeres en alta dirección",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-5-2-b",
+          "status": "complete"
+        },
+        {
+          "id": "5-5-2-c",
+          "title": "Proporción de mujeres empresarias",
+          "description": "Proporción de mujeres empresarias",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-5-2-c",
+          "status": "complete"
+        },
+        {
+          "id": "5-a-2-a",
+          "title": "Grado en que el marco jurídico garantiza la igualdad de derechos de la mujer a la propiedad o el control de tierras",
+          "description": "Grado en que el marco jurídico garantiza la igualdad de derechos de la mujer a la propiedad o el control de tierras",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-a-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "5-a-1a-a",
+          "title": "Proporción de titulares de explotaciones agrícolas, respecto al total de personas trabajadoras en la agricultura",
+          "description": "Proporción de titulares de explotaciones agrícolas, respecto al total de personas trabajadoras en la agricultura",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-a-1a-a",
+          "status": "complete"
+        },
+        {
+          "id": "5-a-1b-a",
+          "title": "Proporción de mujeres titulares de explotaciones agrícolas, respecto al total de titulares de explotaciones agrícolas",
+          "description": "Proporción de mujeres titulares de explotaciones agrícolas, respecto al total de titulares de explotaciones agrícolas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-a-1b-a",
+          "status": "complete"
+        },
+        {
+          "id": "5-a-1b-b",
+          "title": "Proporción de mujeres titulares de explotaciones agrícolas en propiedad, respecto al total de titulares de explotaciones agrícolas en propiedad",
+          "description": "Proporción de mujeres titulares de explotaciones agrícolas en propiedad, respecto al total de titulares de explotaciones agrícolas en propiedad",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-a-1b-b",
+          "status": "complete"
+        },
+        {
+          "id": "5-a-1b-c",
+          "title": "Proporción de mujeres titulares de explotaciones agrícolas en arrendamiento, respecto al total de titulares de explotaciones agrícolas en arrendamiento",
+          "description": "Proporción de mujeres titulares de explotaciones agrícolas en arrendamiento, respecto al total de titulares de explotaciones agrícolas en arrendamiento",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-a-1b-c",
+          "status": "complete"
+        },
+        {
+          "id": "5-b-1-a",
+          "title": "Proporción de personas entre 16 y 74 años que utilizan el teléfono móvil",
+          "description": "Proporción de personas entre 16 y 74 años que utilizan el teléfono móvil",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/5-b-1-a",
+          "status": "complete"
+        }]
+    }
+  },
+  {
+    "goal": {
+      "id": "6",
+      "title": "Garantizar la disponibilidad y la gestión sostenible del agua y el saneamiento para todos",
+      "indicators": [
+        
+        {
+          "id": "6-1-1-a",
+          "title": "Proporción de personas que reciben suministro de agua con cobertura del Sistema Nacional de Aguas de Consumo",
+          "description": "Proporción de personas que reciben suministro de agua con cobertura del Sistema Nacional de Aguas de Consumo",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/6-1-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "6-2-1-a",
+          "title": "Proporción de la carga contaminante correspondiente a las aglomeraciones urbanas de más de 2.000 habitantes equivalentes conectadas a un sistema de colectores de aguas residuales",
+          "description": "Proporción de la carga contaminante correspondiente a las aglomeraciones urbanas de más de 2.000 habitantes equivalentes conectadas a un sistema de colectores de aguas residuales",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/6-2-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "6-3-1-a",
+          "title": "Proporción de la carga contaminante correspondiente a las aglomeraciones urbanas de más de 2.000 habitantes equivalentes que depuran adecuadamente sus aguas residuales",
+          "description": "Proporción de la carga contaminante correspondiente a las aglomeraciones urbanas de más de 2.000 habitantes equivalentes que depuran adecuadamente sus aguas residuales",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/6-3-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "6-b-1-a",
+          "title": "Proporción de dependencias administrativas locales que han establecido políticas y procedimientos operacionales para la participación de las comunidades locales en la gestión y el saneamiento de aguas de consumo",
+          "description": "Proporción de dependencias administrativas locales que han establecido políticas y procedimientos operacionales para la participación de las comunidades locales en la gestión y el saneamiento de aguas de consumo",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/6-b-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "6-b-1-b",
+          "title": "Proporción de dependencias administrativas locales que han establecido políticas y procedimientos operacionales para la participación de las comunidades locales en la gestión de aguas de baño",
+          "description": "Proporción de dependencias administrativas locales que han establecido políticas y procedimientos operacionales para la participación de las comunidades locales en la gestión de aguas de baño",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/6-b-1-b",
+          "status": "complete"
+        }]
+    }
+  },
+  {
+    "goal": {
+      "id": "7",
+      "title": "Garantizar el acceso a una energía asequible, fiable, sostenible y moderna para todos",
+      "indicators": [
+        
+        {
+          "id": "7-2-1-a",
+          "title": "Proporción de energías renovables en la producción de energía eléctrica",
+          "description": "Proporción de energías renovables en la producción de energía eléctrica",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/7-2-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "7-3-1-a",
+          "title": "Consumo de energía eléctrica por unidad de PIB",
+          "description": "Consumo de energía eléctrica por unidad de PIB",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/7-3-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "7-b-1-a",
+          "title": "Capacidad instalada de generación de energía renovable",
+          "description": "Capacidad instalada de generación de energía renovable",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/7-b-1-a",
+          "status": "complete"
+        }]
+    }
+  },
+  {
+    "goal": {
+      "id": "8",
+      "title": "Promover el crecimiento económico sostenido, inclusivo y sostenible, el empleo pleno y productivo y el trabajo decente para todos",
+      "indicators": [
+        
+        {
+          "id": "8-1-1-a",
+          "title": "Tasa de crecimiento anual del PIB real per cápita",
+          "description": "Tasa de crecimiento anual del PIB real per cápita",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-1-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "8-2-1-a",
+          "title": "Tasa de crecimiento anual del PIB real por persona empleada",
+          "description": "Tasa de crecimiento anual del PIB real por persona empleada",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-2-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "8-2-1-b",
+          "title": "Tasa de crecimiento anual del PIB real por hora trabajada",
+          "description": "Tasa de crecimiento anual del PIB real por hora trabajada",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-2-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "8-5-1-a",
+          "title": "Ingreso medio por hora de trabajo",
+          "description": "Ingreso medio por hora de trabajo",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-5-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "8-5-2-a",
+          "title": "Tasa de desempleo",
+          "description": "Tasa de desempleo",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-5-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "8-5-2-d",
+          "title": "Tasa de desempleo de las personas entre 16 y 64 años",
+          "description": "Tasa de desempleo de las personas entre 16 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-5-2-d",
+          "status": "complete"
+        },
+        {
+          "id": "8-5-2-g",
+          "title": "Tasa de desempleo de larga duración de las personas entre 16 y 74 años",
+          "description": "Tasa de desempleo de larga duración de las personas entre 16 y 74 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-5-2-g",
+          "status": "complete"
+        },
+        {
+          "id": "8-5-2-j",
+          "title": "Tasa de empleo de las personas entre 20 y 64 años",
+          "description": "Tasa de empleo de las personas entre 20 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-5-2-j",
+          "status": "complete"
+        },
+        {
+          "id": "8-5-2-m",
+          "title": "Brecha de género en el empleo de las personas entre 20 y 64 años",
+          "description": "Brecha de género en el empleo de las personas entre 20 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-5-2-m",
+          "status": "complete"
+        },
+        {
+          "id": "8-5-2-n",
+          "title": "Brecha de género en el empleo a tiempo parcial de las personas entre 20 y 64 años",
+          "description": "Brecha de género en el empleo a tiempo parcial de las personas entre 20 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-5-2-n",
+          "status": "complete"
+        },
+        {
+          "id": "8-5-2-o",
+          "title": "Brecha de género en el empleo temporal de las personas entre 20 y 64 años",
+          "description": "Brecha de género en el empleo temporal de las personas entre 20 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-5-2-o",
+          "status": "complete"
+        },
+        {
+          "id": "8-5-2-p",
+          "title": "Brecha de género en el empleo a tiempo parcial por subempleo de las personas entre 20 y 64 años",
+          "description": "Brecha de género en el empleo a tiempo parcial por subempleo de las personas entre 20 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-5-2-p",
+          "status": "complete"
+        },
+        {
+          "id": "8-6-1-a",
+          "title": "Proporción de jóvenes entre 15 y 24 años que no cursan estudios, no están empleados ni reciben formación",
+          "description": "Proporción de jóvenes entre 15 y 24 años que no cursan estudios, no están empleados ni reciben formación",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-6-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "8-9-1-a",
+          "title": "Pernoctaciones de turistas por habitante",
+          "description": "Pernoctaciones de turistas por habitante",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-9-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "8-9-1-b",
+          "title": "Pernoctaciones de turistas no residentes por habitante",
+          "description": "Pernoctaciones de turistas no residentes por habitante",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-9-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "8-9-1-c",
+          "title": "Proporción de pernoctaciones de turistas en los dos meses de máxima ocupación sobre el total de pernoctaciones de turistas",
+          "description": "Proporción de pernoctaciones de turistas en los dos meses de máxima ocupación sobre el total de pernoctaciones de turistas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-9-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "8-9-1-d",
+          "title": "Proporción de pernoctaciones de turistas no residentes en los dos meses de máxima ocupación sobre el total de pernoctaciones de turistas no residentes",
+          "description": "Proporción de pernoctaciones de turistas no residentes en los dos meses de máxima ocupación sobre el total de pernoctaciones de turistas no residentes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-9-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "8-9-1-e",
+          "title": "Proporción del gasto en viajes culturales sobre el gasto en viajes por ocio, recreo y vacaciones",
+          "description": "Proporción del gasto en viajes culturales sobre el gasto en viajes por ocio, recreo y vacaciones",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-9-1-e",
+          "status": "complete"
+        },
+        {
+          "id": "8-9-1-f",
+          "title": "Proporción del gasto en viajes culturales sobre el gasto en viajes",
+          "description": "Proporción del gasto en viajes culturales sobre el gasto en viajes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-9-1-f",
+          "status": "complete"
+        },
+        {
+          "id": "8-9-1-g",
+          "title": "Proporción de personas ocupadas en el sector cultural sobre el total de personas ocupadas",
+          "description": "Proporción de personas ocupadas en el sector cultural sobre el total de personas ocupadas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-9-1-g",
+          "status": "complete"
+        },
+        {
+          "id": "8-9-2-a",
+          "title": "Número de personas ocupadas en el sector del turismo",
+          "description": "Número de personas ocupadas en el sector del turismo",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-9-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "8-9-2-d",
+          "title": "Proporción de personas ocupadas en el sector del turismo sobre el total de personas ocupadas",
+          "description": "Proporción de personas ocupadas en el sector del turismo sobre el total de personas ocupadas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-9-2-d",
+          "status": "complete"
+        },
+        {
+          "id": "8-10-1-a",
+          "title": "Número de sucursales de bancos comerciales por cada 100.000 habitantes de 15 y más años",
+          "description": "Número de sucursales de bancos comerciales por cada 100.000 habitantes de 15 y más años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-10-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "8-10-1-b",
+          "title": "Número de cajeros automáticos por cada 100.000 habitantes de 15 y más años",
+          "description": "Número de cajeros automáticos por cada 100.000 habitantes de 15 y más años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-10-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "8-10-2-a",
+          "title": "Proporción de personas entre 18 y 79 años que tienen una cuenta corriente",
+          "description": "Proporción de personas entre 18 y 79 años que tienen una cuenta corriente",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-10-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "8-b-1-a",
+          "title": "Gasto de las administraciones públicas autonómicas en fomento del empleo",
+          "description": "Gasto de las administraciones públicas autonómicas en fomento del empleo",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-b-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "8-b-1-b",
+          "title": "Proporción del gasto de las administraciones públicas autonómicas en fomento del empleo",
+          "description": "Proporción del gasto de las administraciones públicas autonómicas en fomento del empleo",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-b-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "8-b-1-c",
+          "title": "Existencia de una estrategia organizada y en marcha para el empleo juvenil",
+          "description": "Existencia de una estrategia organizada y en marcha para el empleo juvenil",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/8-b-1-c",
+          "status": "complete"
+        }]
+    }
+  },
+  {
+    "goal": {
+      "id": "9",
+      "title": "Construir infraestructuras resilientes, promover la industrialización inclusiva y sostenible y fomentar la innovación",
+      "indicators": [
+        
+        {
+          "id": "9-1-2-a",
+          "title": "Pasajeros transportados por vía aérea",
+          "description": "Pasajeros transportados por vía aérea",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-1-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "9-1-2-b",
+          "title": "Mercancías transportadas por vía aérea",
+          "description": "Mercancías transportadas por vía aérea",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-1-2-b",
+          "status": "complete"
+        },
+        {
+          "id": "9-2-1-a",
+          "title": "Valor añadido del sector manufacturero en proporción al PIB",
+          "description": "Valor añadido del sector manufacturero en proporción al PIB",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-2-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "9-2-1-b",
+          "title": "Valor añadido del sector manufacturero per cápita",
+          "description": "Valor añadido del sector manufacturero per cápita",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-2-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "9-2-2-a",
+          "title": "Proporción de personas ocupadas en el sector manufacturero",
+          "description": "Proporción de personas ocupadas en el sector manufacturero",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-2-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "9-2-2-b",
+          "title": "Empleo del sector manufacturero en proporción al empleo total (personas empleadas)",
+          "description": "Empleo del sector manufacturero en proporción al empleo total (personas empleadas)",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-2-2-b",
+          "status": "complete"
+        },
+        {
+          "id": "9-2-2-c",
+          "title": "Empleo del sector manufacturero en proporción al empleo total (horas trabajadas)",
+          "description": "Empleo del sector manufacturero en proporción al empleo total (horas trabajadas)",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-2-2-c",
+          "status": "complete"
+        },
+        {
+          "id": "9-3-1-a",
+          "title": "Proporción del valor añadido total del sector manufacturero correspondiente a las pequeñas empresas",
+          "description": "Proporción del valor añadido total del sector manufacturero correspondiente a las pequeñas empresas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-3-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "9-4-1-a",
+          "title": "Emisiones de CO2 por unidad de PIB",
+          "description": "Emisiones de CO2 por unidad de PIB",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-4-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "9-4-1-b",
+          "title": "Emisiones de CO2 por unidad de valor añadido del sector manufacturero",
+          "description": "Emisiones de CO2 por unidad de valor añadido del sector manufacturero",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-4-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "9-4-1-c",
+          "title": "Emisiones de CO2 respecto al año 1990",
+          "description": "Emisiones de CO2 respecto al año 1990",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-4-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "9-4-1-d",
+          "title": "Emisiones de CO2 respecto al año 2005",
+          "description": "Emisiones de CO2 respecto al año 2005",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-4-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "9-4-1-e",
+          "title": "Emisiones de PM2,5 por unidad de valor añadido del sector manufacturero",
+          "description": "Emisiones de PM2,5 por unidad de valor añadido del sector manufacturero",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-4-1-e",
+          "status": "complete"
+        },
+        {
+          "id": "9-4-1-f",
+          "title": "Emisiones de PM10 por unidad de valor añadido del sector manufacturero",
+          "description": "Emisiones de PM10 por unidad de valor añadido del sector manufacturero",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-4-1-f",
+          "status": "complete"
+        },
+        {
+          "id": "9-5-1-a",
+          "title": "Gastos en investigación y desarrollo en proporción al PIB",
+          "description": "Gastos en investigación y desarrollo en proporción al PIB",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-5-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "9-5-2-a",
+          "title": "Número de personas investigadoras (en equivalente a tiempo completo) por cada millón de habitantes",
+          "description": "Número de personas investigadoras (en equivalente a tiempo completo) por cada millón de habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-5-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "9-b-1-a",
+          "title": "Proporción del valor añadido total del sector manufacturero correspondiente a las actividades de media-alta y alta tecnología",
+          "description": "Proporción del valor añadido total del sector manufacturero correspondiente a las actividades de media-alta y alta tecnología",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-b-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "9-c-1-a",
+          "title": "Proporción de hogares cubiertos con redes móviles 3,5G",
+          "description": "Proporción de hogares cubiertos con redes móviles 3,5G",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-c-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "9-c-1-b",
+          "title": "Proporción de hogares cubiertos con redes móviles 4G",
+          "description": "Proporción de hogares cubiertos con redes móviles 4G",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-c-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "9-c-1-c",
+          "title": "Proporción de hogares cubiertos con redes móviles 5G",
+          "description": "Proporción de hogares cubiertos con redes móviles 5G",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/9-c-1-c",
+          "status": "complete"
+        }]
+    }
+  },
+  {
+    "goal": {
+      "id": "10",
+      "title": "Reducir la desigualdad en los países y entre ellos",
+      "indicators": [
+        
+        {
+          "id": "10-1-1-a",
+          "title": "Tasa de crecimiento per cápita de los gastos de los hogares del 40% más pobre de la población",
+          "description": "Tasa de crecimiento per cápita de los gastos de los hogares del 40% más pobre de la población",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/10-1-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "10-1-1-b",
+          "title": "Tasa de crecimiento per cápita de los gastos de los hogares de la población total",
+          "description": "Tasa de crecimiento per cápita de los gastos de los hogares de la población total",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/10-1-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "10-1-1-c",
+          "title": "Tasa de crecimiento per cápita de los ingresos de los hogares del 40% más pobre de la población",
+          "description": "Tasa de crecimiento per cápita de los ingresos de los hogares del 40% más pobre de la población",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/10-1-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "10-1-1-d",
+          "title": "Tasa de crecimiento per cápita de los ingresos de los hogares de la población total",
+          "description": "Tasa de crecimiento per cápita de los ingresos de los hogares de la población total",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/10-1-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "10-2-1-a",
+          "title": "Proporción de personas que viven por debajo del 50% de la mediana de los ingresos, considerando la mediana nacional",
+          "description": "Proporción de personas que viven por debajo del 50% de la mediana de los ingresos, considerando la mediana nacional",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/10-2-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "10-2-1-b",
+          "title": "Proporción de personas que viven por debajo del 50% de la mediana de los ingresos, considerando la mediana autonómica",
+          "description": "Proporción de personas que viven por debajo del 50% de la mediana de los ingresos, considerando la mediana autonómica",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/10-2-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "10-4-1-a",
+          "title": "Proporción del PIB generada por el trabajo asalariado",
+          "description": "Proporción del PIB generada por el trabajo asalariado",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/10-4-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "10-7-4-1",
+          "title": "Número de personas refugiadas por cada 100.000 habitantes",
+          "description": "Número de personas refugiadas por cada 100.000 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/10-7-4-1",
+          "status": "complete"
+        }]
+    }
+  },
+  {
+    "goal": {
+      "id": "11",
+      "title": "Lograr que las ciudades y los asentamientos humanos sean inclusivos, seguros, resilientes y sostenibles",
+      "indicators": [
+        
+        {
+          "id": "11-1-1-a",
+          "title": "Proporción de personas que viven en hogares con determinadas deficiencias en la vivienda",
+          "description": "Proporción de personas que viven en hogares con determinadas deficiencias en la vivienda",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/11-1-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "11-1-1-b",
+          "title": "Proporción de personas que en su vivienda sufren problemas de ruidos procedentes del vecindario o del exterior",
+          "description": "Proporción de personas que en su vivienda sufren problemas de ruidos procedentes del vecindario o del exterior",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/11-1-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "11-3-2-a",
+          "title": "Proporción de ciudades que cuentan con una estructura de participación directa de la sociedad civil en la planificación y la gestión urbana que funcione con regularidad y democráticamente",
+          "description": "Proporción de ciudades que cuentan con una estructura de participación directa de la sociedad civil en la planificación y la gestión urbana que funcione con regularidad y democráticamente",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/11-3-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "11-4-1-a",
+          "title": "Gasto per cápita de las administraciones públicas autonómicas y locales en la preservación, protección y conservación del patrimonio cultural",
+          "description": "Gasto per cápita de las administraciones públicas autonómicas y locales en la preservación, protección y conservación del patrimonio cultural",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/11-4-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "11-4-1-b",
+          "title": "Gasto per cápita de las administraciones públicas autonómicas en la preservación, protección y conservación del patrimonio cultural",
+          "description": "Gasto per cápita de las administraciones públicas autonómicas en la preservación, protección y conservación del patrimonio cultural",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/11-4-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "11-4-1-c",
+          "title": "Gasto per cápita de las administraciones públicas locales en la preservación, protección y conservación del patrimonio cultural",
+          "description": "Gasto per cápita de las administraciones públicas locales en la preservación, protección y conservación del patrimonio cultural",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/11-4-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "11-5-1-a",
+          "title": "Número de personas muertas directamente atribuido a desastres por cada 100.000 habitantes",
+          "description": "Número de personas muertas directamente atribuido a desastres por cada 100.000 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/11-5-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "11-5-2-a",
+          "title": "Indemnizaciones por daños personales, pérdidas pecuniarias y daños de bienes pagadas o provisionadas en proporción al PIB",
+          "description": "Indemnizaciones por daños personales, pérdidas pecuniarias y daños de bienes pagadas o provisionadas en proporción al PIB",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/11-5-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "11-6-1-a",
+          "title": "Residuos municipales recogidos per cápita",
+          "description": "Residuos municipales recogidos per cápita",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/11-6-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "11-6-1-b",
+          "title": "Proporción de residuos municipales incinerados en relación al total de residuos municipales generados y tratados",
+          "description": "Proporción de residuos municipales incinerados en relación al total de residuos municipales generados y tratados",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/11-6-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "11-6-1-c",
+          "title": "Proporción de residuos municipales vertidos en relación al total de residuos municipales generados y tratados",
+          "description": "Proporción de residuos municipales vertidos en relación al total de residuos municipales generados y tratados",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/11-6-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "11-6-1-d",
+          "title": "Proporción de residuos municipales reciclados en relación al total de residuos municipales generados y tratados",
+          "description": "Proporción de residuos municipales reciclados en relación al total de residuos municipales generados y tratados",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/11-6-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "11-6-2-a",
+          "title": "Nivel medio de PM10 en las ciudades ponderado según la población",
+          "description": "Nivel medio de PM10 en las ciudades ponderado según la población",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/11-6-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "11-6-2-b",
+          "title": "Nivel medio de PM2,5 en las ciudades ponderado según la población",
+          "description": "Nivel medio de PM2,5 en las ciudades ponderado según la población",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/11-6-2-b",
+          "status": "complete"
+        },
+        {
+          "id": "11-7-1-a",
+          "title": "Proporción de la superficie construida que se dedica a espacios públicos abiertos y calles en las ciudades",
+          "description": "Proporción de la superficie construida que se dedica a espacios públicos abiertos y calles en las ciudades",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/11-7-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "11-7-2-a",
+          "title": "Número de personas que han sido víctimas de acoso no sexual o sexual en los últimos 12 meses por cada 100.000 habitantes",
+          "description": "Número de personas que han sido víctimas de acoso no sexual o sexual en los últimos 12 meses por cada 100.000 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/11-7-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "11-a-1-a",
+          "title": "Proporción de la población residente en municipios que disponen de plan general o normas subsidiarias de planeamiento urbanístico",
+          "description": "Proporción de la población residente en municipios que disponen de plan general o normas subsidiarias de planeamiento urbanístico",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/11-a-1-a",
+          "status": "complete"
+        }]
+    }
+  },
+  {
+    "goal": {
+      "id": "12",
+      "title": "Garantizar modalidades de consumo y producción sostenibles",
+      "indicators": [
+        
+        {
+          "id": "12-1-1-a",
+          "title": "Se elaboran, adoptan o aplican instrumentos de política destinados a apoyar la transición hacia modalidades de consumo y producción sostenibles",
+          "description": "Se elaboran, adoptan o aplican instrumentos de política destinados a apoyar la transición hacia modalidades de consumo y producción sostenibles",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/12-1-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "12-5-1-a",
+          "title": "Proporción de residuos municipales reciclados en relación al total de residuos municipales generados y tratados",
+          "description": "Proporción de residuos municipales reciclados en relación al total de residuos municipales generados y tratados",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/12-5-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "12-6-1-a",
+          "title": "Número de licencias de Etiqueta Ecológica Europea",
+          "description": "Número de licencias de Etiqueta Ecológica Europea",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/12-6-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "12-6-1-b",
+          "title": "Número de organizaciones con Sistema comunitario de gestión y auditoría medioambiental",
+          "description": "Número de organizaciones con Sistema comunitario de gestión y auditoría medioambiental",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/12-6-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "12-a-1-a",
+          "title": "Capacidad instalada de generación de energía renovable",
+          "description": "Capacidad instalada de generación de energía renovable",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/12-a-1-a",
+          "status": "complete"
+        }]
+    }
+  },
+  {
+    "goal": {
+      "id": "13",
+      "title": "Adoptar medidas urgentes para combatir el cambio climático y sus efectos",
+      "indicators": [
+        
+        {
+          "id": "13-1-1-a",
+          "title": "Número de personas muertas directamente atribuido a desastres por cada 100.000 habitantes",
+          "description": "Número de personas muertas directamente atribuido a desastres por cada 100.000 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/13-1-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "13-2-2-a",
+          "title": "Emisiones totales de gases de efecto invernadero por unidad de PIB",
+          "description": "Emisiones totales de gases de efecto invernadero por unidad de PIB",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/13-2-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "13-2-2-b",
+          "title": "Emisiones totales de gases de efecto invernadero per cápita",
+          "description": "Emisiones totales de gases de efecto invernadero per cápita",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/13-2-2-b",
+          "status": "complete"
+        },
+        {
+          "id": "13-2-2-c",
+          "title": "Emisiones de gases de efecto invernadero respecto al año 1990",
+          "description": "Emisiones de gases de efecto invernadero respecto al año 1990",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/13-2-2-c",
+          "status": "complete"
+        },
+        {
+          "id": "13-2-2-d",
+          "title": "Emisiones de gases de efecto invernadero respecto al año 2005",
+          "description": "Emisiones de gases de efecto invernadero respecto al año 2005",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/13-2-2-d",
+          "status": "complete"
+        }]
+    }
+  },
+  {
+    "goal": {
+      "id": "14",
+      "title": "Conservar y utilizar sosteniblemente los océanos, los mares y los recursos marinos para el desarrollo sostenible",
+      "indicators": [
+        
+        {
+          "id": "14-3-1-a",
+          "title": "Acidez media del mar",
+          "description": "Acidez media del mar",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/14-3-1-a",
+          "status": "complete"
+        }]
+    }
+  },
+  {
+    "goal": {
+      "id": "15",
+      "title": "Proteger, restablecer y promover el uso sostenible de los ecosistemas terrestres, gestionar sosteniblemente los bosques, luchar contra la desertificación, detener e invertir la degradación de las tierras y detener la pérdida de biodiversidad",
+      "indicators": [
+        
+        {
+          "id": "15-1-1-a",
+          "title": "Superficie de bosque en proporción a la superficie total",
+          "description": "Superficie de bosque en proporción a la superficie total",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-1-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "15-1-2-a",
+          "title": "Proporción de la superficie terrestre incluida en áreas protegidas",
+          "description": "Proporción de la superficie terrestre incluida en áreas protegidas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-1-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "15-1-2-b",
+          "title": "Proporción de la superficie de tierras de cultivo incluida en áreas protegidas",
+          "description": "Proporción de la superficie de tierras de cultivo incluida en áreas protegidas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-1-2-b",
+          "status": "complete"
+        },
+        {
+          "id": "15-1-2-c",
+          "title": "Proporción de la superficie de bosques incluida en áreas protegidas",
+          "description": "Proporción de la superficie de bosques incluida en áreas protegidas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-1-2-c",
+          "status": "complete"
+        },
+        {
+          "id": "15-1-2-d",
+          "title": "Proporción de la superficie de pastizales incluida en áreas protegidas",
+          "description": "Proporción de la superficie de pastizales incluida en áreas protegidas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-1-2-d",
+          "status": "complete"
+        },
+        {
+          "id": "15-1-2-e",
+          "title": "Proporción de la superficie de otras tierras incluida en áreas protegidas",
+          "description": "Proporción de la superficie de otras tierras incluida en áreas protegidas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-1-2-e",
+          "status": "complete"
+        },
+        {
+          "id": "15-1-2-f",
+          "title": "Proporción de la superficie de asentamientos incluida en áreas protegidas",
+          "description": "Proporción de la superficie de asentamientos incluida en áreas protegidas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-1-2-f",
+          "status": "complete"
+        },
+        {
+          "id": "15-1-2-g",
+          "title": "Proporción de la superficie de humedales incluida en áreas protegidas",
+          "description": "Proporción de la superficie de humedales incluida en áreas protegidas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-1-2-g",
+          "status": "complete"
+        },
+        {
+          "id": "15-2-1-a",
+          "title": "Superficie forestal con instrumentos de gestión sostenible vigentes",
+          "description": "Superficie forestal con instrumentos de gestión sostenible vigentes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-2-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "15-2-1-b",
+          "title": "Proporción de la superficie forestal con instrumentos de gestión sostenible vigentes",
+          "description": "Proporción de la superficie forestal con instrumentos de gestión sostenible vigentes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-2-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "15-4-1-a",
+          "title": "Proporción de la superficie de montaña incluida en áreas protegidas",
+          "description": "Proporción de la superficie de montaña incluida en áreas protegidas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-4-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "15-4-1-b",
+          "title": "Proporción de la superficie de tierras de cultivo en zonas de montaña incluida en áreas protegidas",
+          "description": "Proporción de la superficie de tierras de cultivo en zonas de montaña incluida en áreas protegidas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-4-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "15-4-1-c",
+          "title": "Proporción de la superficie de bosques en zonas de montaña incluida en áreas protegidas",
+          "description": "Proporción de la superficie de bosques en zonas de montaña incluida en áreas protegidas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-4-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "15-4-1-d",
+          "title": "Proporción de la superficie de pastizales en zonas de montaña incluida en áreas protegidas",
+          "description": "Proporción de la superficie de pastizales en zonas de montaña incluida en áreas protegidas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-4-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "15-4-1-e",
+          "title": "Proporción de la superficie de otras tierras en zonas de montaña incluida en áreas protegidas",
+          "description": "Proporción de la superficie de otras tierras en zonas de montaña incluida en áreas protegidas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-4-1-e",
+          "status": "complete"
+        },
+        {
+          "id": "15-4-1-f",
+          "title": "Proporción de la superficie de asentamientos en zonas de montaña incluida en áreas protegidas",
+          "description": "Proporción de la superficie de asentamientos en zonas de montaña incluida en áreas protegidas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-4-1-f",
+          "status": "complete"
+        },
+        {
+          "id": "15-4-1-g",
+          "title": "Proporción de la superficie de humedales en zonas de montaña incluida en áreas protegidas",
+          "description": "Proporción de la superficie de humedales en zonas de montaña incluida en áreas protegidas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-4-1-g",
+          "status": "complete"
+        },
+        {
+          "id": "15-4-2-a",
+          "title": "Índice de cobertura verde de las montañas",
+          "description": "Índice de cobertura verde de las montañas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-4-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "15-8-1-a",
+          "title": "Se dispone de legislación pertinente y se destinan recursos para la prevención o el control de las especies exóticas invasoras",
+          "description": "Se dispone de legislación pertinente y se destinan recursos para la prevención o el control de las especies exóticas invasoras",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/15-8-1-a",
+          "status": "complete"
+        }]
+    }
+  },
+  {
+    "goal": {
+      "id": "16",
+      "title": "Promover sociedades pacíficas e inclusivas para el desarrollo sostenible, facilitar el acceso a la justicia para todos y construir a todos los niveles instituciones eficaces e inclusivas que rindan cuentas",
+      "indicators": [
+        
+        {
+          "id": "16-1-2-a",
+          "title": "Muertes relacionadas con conflictos por cada 100.000 habitantes",
+          "description": "Muertes relacionadas con conflictos por cada 100.000 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-1-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "16-1-4-a",
+          "title": "Proporción de personas de 16 y más años que se sienten seguras al caminar solas en su zona de residencia",
+          "description": "Proporción de personas de 16 y más años que se sienten seguras al caminar solas en su zona de residencia",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-1-4-a",
+          "status": "complete"
+        },
+        {
+          "id": "16-1-4-b",
+          "title": "Proporción de personas que viven en una zona con problemas de delincuencia o vandalismo",
+          "description": "Proporción de personas que viven en una zona con problemas de delincuencia o vandalismo",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-1-4-b",
+          "status": "complete"
+        },
+        {
+          "id": "16-2-2-a",
+          "title": "Número de víctimas detectadas de tráfico de personas por cada 100.000 habitantes",
+          "description": "Número de víctimas detectadas de tráfico de personas por cada 100.000 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-2-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "16-2-2-b",
+          "title": "Número de víctimas detectadas de tráfico de personas para explotación sexual por cada 100.000 habitantes",
+          "description": "Número de víctimas detectadas de tráfico de personas para explotación sexual por cada 100.000 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-2-2-b",
+          "status": "complete"
+        },
+        {
+          "id": "16-2-2-c",
+          "title": "Número de víctimas detectadas de tráfico de personas para explotación laboral por cada 100.000 habitantes",
+          "description": "Número de víctimas detectadas de tráfico de personas para explotación laboral por cada 100.000 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-2-2-c",
+          "status": "complete"
+        },
+        {
+          "id": "16-2-2-d",
+          "title": "Número de víctimas detectadas de tráfico de personas para la obtención de órganos por cada 100.000 habitantes",
+          "description": "Número de víctimas detectadas de tráfico de personas para la obtención de órganos por cada 100.000 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-2-2-d",
+          "status": "complete"
+        },
+        {
+          "id": "16-2-2-e",
+          "title": "Número de víctimas detectadas de tráfico de personas para otros fines (matrimonios forzados, criminalidad forzada o mendicidad) por cada 100.000 habitantes",
+          "description": "Número de víctimas detectadas de tráfico de personas para otros fines (matrimonios forzados, criminalidad forzada o mendicidad) por cada 100.000 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-2-2-e",
+          "status": "complete"
+        },
+        {
+          "id": "16-3-2-a",
+          "title": "Proporción de personas detenidas que no han sido condenadas respecto al total de personas reclusas",
+          "description": "Proporción de personas detenidas que no han sido condenadas respecto al total de personas reclusas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-3-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "16-6-1-a",
+          "title": "Gasto liquidado en proporción al gasto inicial de los presupuestos de las administraciones públicas autonómicas",
+          "description": "Gasto liquidado en proporción al gasto inicial de los presupuestos de las administraciones públicas autonómicas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-6-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "16-6-1-b",
+          "title": "Gasto liquidado en proporción al gasto inicial de los presupuestos de las administraciones públicas locales",
+          "description": "Gasto liquidado en proporción al gasto inicial de los presupuestos de las administraciones públicas locales",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-6-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "16-6-2-a",
+          "title": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos",
+          "description": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-6-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "16-6-2-b",
+          "title": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos en materia de enseñanza",
+          "description": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos en materia de enseñanza",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-6-2-b",
+          "status": "complete"
+        },
+        {
+          "id": "16-6-2-c",
+          "title": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos en materia de asistencia sanitaria",
+          "description": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos en materia de asistencia sanitaria",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-6-2-c",
+          "status": "complete"
+        },
+        {
+          "id": "16-6-2-d",
+          "title": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos en materia de gestión de pensiones",
+          "description": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos en materia de gestión de pensiones",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-6-2-d",
+          "status": "complete"
+        },
+        {
+          "id": "16-6-2-e",
+          "title": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos en materia de administración de justicia",
+          "description": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos en materia de administración de justicia",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-6-2-e",
+          "status": "complete"
+        },
+        {
+          "id": "16-6-2-f",
+          "title": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos en materia de seguridad ciudadana",
+          "description": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos en materia de seguridad ciudadana",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-6-2-f",
+          "status": "complete"
+        },
+        {
+          "id": "16-6-2-g",
+          "title": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos en materia de servicios sociales",
+          "description": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos en materia de servicios sociales",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-6-2-g",
+          "status": "complete"
+        },
+        {
+          "id": "16-6-2-h",
+          "title": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos en materia de transporte público",
+          "description": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos en materia de transporte público",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-6-2-h",
+          "status": "complete"
+        },
+        {
+          "id": "16-6-2-i",
+          "title": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos en materia de obras públicas",
+          "description": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos en materia de obras públicas",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-6-2-i",
+          "status": "complete"
+        },
+        {
+          "id": "16-6-2-j",
+          "title": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos en materia de ayuda a personas dependientes",
+          "description": "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos en materia de ayuda a personas dependientes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-6-2-j",
+          "status": "complete"
+        },
+        {
+          "id": "16-7-1-a",
+          "title": "Ratio de la proporción de mujeres en el sector público respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "description": "Ratio de la proporción de mujeres en el sector público respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-7-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "16-7-1-b",
+          "title": "Ratio de la proporción de mujeres en el sector público estatal respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "description": "Ratio de la proporción de mujeres en el sector público estatal respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-7-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "16-7-1-c",
+          "title": "Ratio de la proporción de mujeres en las Fuerzas y Cuerpos de Seguridad del Estado respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "description": "Ratio de la proporción de mujeres en las Fuerzas y Cuerpos de Seguridad del Estado respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-7-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "16-7-1-d",
+          "title": "Ratio de la proporción de mujeres en las Fuerzas Armadas respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "description": "Ratio de la proporción de mujeres en las Fuerzas Armadas respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-7-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "16-7-1-e",
+          "title": "Ratio de la proporción de mujeres en la Administración de Justicia del Estado respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "description": "Ratio de la proporción de mujeres en la Administración de Justicia del Estado respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-7-1-e",
+          "status": "complete"
+        },
+        {
+          "id": "16-7-1-f",
+          "title": "Ratio de la proporción de mujeres en el sector público autonómico respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "description": "Ratio de la proporción de mujeres en el sector público autonómico respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-7-1-f",
+          "status": "complete"
+        },
+        {
+          "id": "16-7-1-g",
+          "title": "Ratio de la proporción de mujeres en los cuerpos de policía autonómicos respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "description": "Ratio de la proporción de mujeres en los cuerpos de policía autonómicos respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-7-1-g",
+          "status": "complete"
+        },
+        {
+          "id": "16-7-1-h",
+          "title": "Ratio de la proporción de mujeres en la Administración de Justicia Autonómica respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "description": "Ratio de la proporción de mujeres en la Administración de Justicia Autonómica respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-7-1-h",
+          "status": "complete"
+        },
+        {
+          "id": "16-7-1-i",
+          "title": "Ratio de la proporción de mujeres en los centros educativos no universitarios autonómicos respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "description": "Ratio de la proporción de mujeres en los centros educativos no universitarios autonómicos respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-7-1-i",
+          "status": "complete"
+        },
+        {
+          "id": "16-7-1-j",
+          "title": "Ratio de la proporción de mujeres en las instituciones sanitarias autonómicas respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "description": "Ratio de la proporción de mujeres en las instituciones sanitarias autonómicas respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-7-1-j",
+          "status": "complete"
+        },
+        {
+          "id": "16-7-1-k",
+          "title": "Ratio de la proporción de mujeres en el sector público local respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "description": "Ratio de la proporción de mujeres en el sector público local respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-7-1-k",
+          "status": "complete"
+        },
+        {
+          "id": "16-7-1-l",
+          "title": "Ratio de la proporción de mujeres en los ayuntamientos respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "description": "Ratio de la proporción de mujeres en los ayuntamientos respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-7-1-l",
+          "status": "complete"
+        },
+        {
+          "id": "16-7-1-m",
+          "title": "Ratio de la proporción de mujeres en las diputaciones, cabildos y consejos insulares respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "description": "Ratio de la proporción de mujeres en las diputaciones, cabildos y consejos insulares respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-7-1-m",
+          "status": "complete"
+        },
+        {
+          "id": "16-7-1-n",
+          "title": "Ratio de la proporción de mujeres en las universidades respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "description": "Ratio de la proporción de mujeres en las universidades respecto a la proporción de mujeres en la población entre 16 y 64 años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-7-1-n",
+          "status": "complete"
+        },
+        {
+          "id": "16-9-1-a",
+          "title": "Proporción de menores de 5 años cuyo nacimiento se ha registrado ante una autoridad civil",
+          "description": "Proporción de menores de 5 años cuyo nacimiento se ha registrado ante una autoridad civil",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-9-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "16-a-1-a",
+          "title": "Existencia de instituciones nacionales de derechos humanos independientes de conformidad con los Principios de París",
+          "description": "Existencia de instituciones nacionales de derechos humanos independientes de conformidad con los Principios de París",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/16-a-1-a",
+          "status": "complete"
+        }]
+    }
+  },
+  {
+    "goal": {
+      "id": "17",
+      "title": "Fortalecer los medios de implementación y revitalizar la Alianza Mundial para el Desarrollo Sostenible",
+      "indicators": [
+        
+        {
+          "id": "17-1-1-a",
+          "title": "Total de ingresos de las Administraciones Públicas Autonómicas y Locales en proporción al PIB",
+          "description": "Total de ingresos de las Administraciones Públicas Autonómicas y Locales en proporción al PIB",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-1-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "17-1-2-a",
+          "title": "Proporción de los ingresos de las administraciones públicas autonómicas y locales provenientes de impuestos",
+          "description": "Proporción de los ingresos de las administraciones públicas autonómicas y locales provenientes de impuestos",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-1-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "17-1-2-b",
+          "title": "Proporción de los ingresos no financieros de las administraciones públicas autonómicas y locales provenientes de impuestos",
+          "description": "Proporción de los ingresos no financieros de las administraciones públicas autonómicas y locales provenientes de impuestos",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-1-2-b",
+          "status": "complete"
+        },
+        {
+          "id": "17-3-1-a",
+          "title": "Inversión directa neta en los países receptores de Ayuda Oficial al Desarrollo",
+          "description": "Inversión directa neta en los países receptores de Ayuda Oficial al Desarrollo",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-3-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "17-3-1-b",
+          "title": "Inversión directa neta en los países receptores de Ayuda Oficial al Desarrollo en proporción al PIB",
+          "description": "Inversión directa neta en los países receptores de Ayuda Oficial al Desarrollo en proporción al PIB",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-3-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "17-3-1-c",
+          "title": "Ayuda Oficial al Desarrollo neta de las administraciones públicas autonómicas y locales",
+          "description": "Ayuda Oficial al Desarrollo neta de las administraciones públicas autonómicas y locales",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-3-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "17-3-1-d",
+          "title": "Ayuda Oficial al Desarrollo neta de las administraciones públicas autonómicas y locales en proporción al PIB",
+          "description": "Ayuda Oficial al Desarrollo neta de las administraciones públicas autonómicas y locales en proporción al PIB",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-3-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "17-3-2-a",
+          "title": "Volumen de remesas enviadas al extranjero",
+          "description": "Volumen de remesas enviadas al extranjero",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-3-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "17-3-2-b",
+          "title": "Volumen de remesas enviadas al extranjero en proporción al PIB",
+          "description": "Volumen de remesas enviadas al extranjero en proporción al PIB",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-3-2-b",
+          "status": "complete"
+        },
+        {
+          "id": "17-6-1-a",
+          "title": "Número de líneas de banda ancha fija por cada 100 habitantes",
+          "description": "Número de líneas de banda ancha fija por cada 100 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-6-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "17-6-1-b",
+          "title": "Número de líneas de banda ancha fija con tecnología de acceso DSL por cada 100 habitantes",
+          "description": "Número de líneas de banda ancha fija con tecnología de acceso DSL por cada 100 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-6-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "17-6-1-c",
+          "title": "Número de líneas de banda ancha fija con tecnología de acceso HFC por cada 100 habitantes",
+          "description": "Número de líneas de banda ancha fija con tecnología de acceso HFC por cada 100 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-6-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "17-6-1-d",
+          "title": "Número de líneas de banda ancha fija con tecnología de acceso FTTH por cada 100 habitantes",
+          "description": "Número de líneas de banda ancha fija con tecnología de acceso FTTH por cada 100 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-6-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "17-6-1-e",
+          "title": "Número de líneas de banda ancha fija con otra tecnología de acceso por cada 100 habitantes",
+          "description": "Número de líneas de banda ancha fija con otra tecnología de acceso por cada 100 habitantes",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-6-1-e",
+          "status": "complete"
+        },
+        {
+          "id": "17-8-1-a",
+          "title": "Proporción de personas entre 16 y 74 años que han utilizado Internet en los últimos tres meses",
+          "description": "Proporción de personas entre 16 y 74 años que han utilizado Internet en los últimos tres meses",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-8-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "17-13-1-a",
+          "title": "Tasa de variación interanual del PIB real",
+          "description": "Tasa de variación interanual del PIB real",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-13-1-a",
+          "status": "complete"
+        },
+        {
+          "id": "17-13-1-b",
+          "title": "Tasa de desempleo",
+          "description": "Tasa de desempleo",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-13-1-b",
+          "status": "complete"
+        },
+        {
+          "id": "17-13-1-c",
+          "title": "Tasa de variación interanual del índice de precios de consumo",
+          "description": "Tasa de variación interanual del índice de precios de consumo",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-13-1-c",
+          "status": "complete"
+        },
+        {
+          "id": "17-13-1-d",
+          "title": "Volumen de remesas enviadas al extranjero en proporción al PIB",
+          "description": "Volumen de remesas enviadas al extranjero en proporción al PIB",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-13-1-d",
+          "status": "complete"
+        },
+        {
+          "id": "17-13-1-e",
+          "title": "Deuda bruta de las administraciones públicas autonómicas según el protocolo de déficit excesivo en proporción al PIB",
+          "description": "Deuda bruta de las administraciones públicas autonómicas según el protocolo de déficit excesivo en proporción al PIB",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-13-1-e",
+          "status": "complete"
+        },
+        {
+          "id": "17-13-1-f",
+          "title": "Ingresos fiscales de las administraciones públicas autonómicas en proporción al PIB",
+          "description": "Ingresos fiscales de las administraciones públicas autonómicas en proporción al PIB",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-13-1-f",
+          "status": "complete"
+        },
+        {
+          "id": "17-13-1-g",
+          "title": "Saldo fiscal de las administraciones públicas autonómicas en proporción al PIB",
+          "description": "Saldo fiscal de las administraciones públicas autonómicas en proporción al PIB",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-13-1-g",
+          "status": "complete"
+        },
+        {
+          "id": "17-18-2-a",
+          "title": "La legislación sobre estadísticas cumple los Principios Fundamentales de las Estadísticas Oficiales",
+          "description": "La legislación sobre estadísticas cumple los Principios Fundamentales de las Estadísticas Oficiales",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-18-2-a",
+          "status": "complete"
+        },
+        {
+          "id": "17-18-3-a",
+          "title": "Se dispone de un plan estadístico plenamente financiado y en fase de aplicación",
+          "description": "Se dispone de un plan estadístico plenamente financiado y en fase de aplicación",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-18-3-a",
+          "status": "complete"
+        },
+        {
+          "id": "17-19-2a-a",
+          "title": "Se ha realizado al menos un censo de población y vivienda en los últimos diez años",
+          "description": "Se ha realizado al menos un censo de población y vivienda en los últimos diez años",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-19-2a-a",
+          "status": "complete"
+        },
+        {
+          "id": "17-19-2b-a",
+          "title": "Se ha registrado el 100% de los nacimientos y al menos el 80% de las defunciones",
+          "description": "Se ha registrado el 100% de los nacimientos y al menos el 80% de las defunciones",
+          "keywords": "",
+          "href": "/indicadores-ods-asturias-pruebas/17-19-2b-a",
+          "status": "complete"
+        }]
+    }
+  }]

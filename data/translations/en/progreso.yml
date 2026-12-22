@@ -1,0 +1,26 @@
+menu: Progress
+titulo: Progress statistics
+intro: This page summarises the progress of Asturias towards the Sustainable Development Goals since 2015. Each indicator is compared with its desired direction or its 2030 target value, and results are aggregated into targets and goals following Eustat's methodology.
+metodologia: See Eustat's methodology (in Spanish)
+objetivos: Progress by goal
+objetivos_ayuda: Each icon is placed by the goal's score, from −5 (deterioration) to +5 (progress). Select an icon to see its targets and indicators.
+metas: Progress of targets
+indicadores: Progress of indicators
+detalle: Detail by goal
+detalle_ayuda: Expand a goal to see its targets, indicators and the Asturian series used.
+objetivo: Goal
+meta: Target
+puntuacion: Score
+metas_evaluadas: targets assessed
+de: of
+total: in total
+sin_series: No series for Asturias
+fuente: Prepared by SADEI following Eustat's methodology.
+significativo: Significant progress or target met
+moderado: Moderate progress
+estancamiento: Stagnation
+retroceso_moderado: Moderate deterioration or insufficient progress
+retroceso_significativo: Significant deterioration
+no_evaluable: Not assessable
+sin_datos: Data not available
+no_aplicable: Not applicable
