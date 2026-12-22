@@ -2,7 +2,7 @@
 
 Copia de `indicadores-ods-asturias` para probar cambios sin tocar la web publicada.
 
-- Se publica en https://sadeiasturias.github.io/indicadores-ods-asturias-pruebas/ con cada cambio en la rama `develop`.
+- Se publica en GitHub Pages, en `https://<cuenta>.github.io/indicadores-ods-asturias-pruebas/`, con cada cambio en la rama `develop`. Funciona igual en cualquier cuenta mientras el proyecto conserve este nombre; si cambia, hay que cambiar `baseurl` en `_config.yml`.
 - Lee los datos ya publicados de `asturias-datos`; no los modifica.
 - La pestaña de progreso lee los CSV de `data/progreso`, que genera `scripts/progreso/exportar_progreso_web.R`.
 
