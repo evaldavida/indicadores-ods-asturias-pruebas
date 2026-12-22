@@ -13,7 +13,9 @@
     <div class="logo-and-mobile-widgets">
 
       <a class="navbar-brand" href="{{ page.baseurl }}" id="home">
+        {% if site.pruebas %}<span style="display:block;padding:20px 0;font-size:26px;line-height:1.2;font-weight:bold;color:#1a1a1a">Indicadores ODS<br>de Asturias</span>{% else %}
         <img src="{{ site.baseurl }}/assets/img/SDG_logo.png" alt="{{ page.t.general.sdg }} - {{ page.t.header.tag_line }}" />
+        {% endif %}
         <!-- modify image size in custom.scss  -->
       </a>
 

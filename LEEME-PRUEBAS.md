@@ -12,6 +12,7 @@ Estos cambios son solo de pruebas:
 
 - `_config.yml`: `baseurl`, `pruebas` y `ga_prod`.
 - `_includes/header.html`: el aviso amarillo.
+- `_includes/components/header/header-default.html`: el título de texto en lugar del logotipo.
 - `_includes/head.html`: todo el fichero.
 - `LEEME-PRUEBAS.md`.
 
