@@ -1,0 +1,97 @@
+{% include head.html %}
+{% include header.html %}
+{%- assign p = site.data.progreso -%}
+{%- assign meta_web = site.data[page.language].meta -%}
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/progreso.css?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
+
+<div id="main-content" class="container progreso" role="main">
+  <h1>{{ "progreso.titulo" | t }}</h1>
+  <p>{{ "progreso.intro" | t }} <a href="https://sdg.eustat.eus/es/metodologia/">{{ "progreso.metodologia" | t }}</a>.</p>
+
+  <h2>{{ "progreso.objetivos" | t }}</h2>
+  <p>{{ "progreso.objetivos_ayuda" | t }}</p>
+  <div class="pg-escala-zona">
+    <div class="pg-escala" id="pg-escala">
+      {%- for o in p.objetivos -%}
+      {%- if o.puntuacion and o.puntuacion != "" -%}
+      {%- assign clave = "global_goals." | append: o.ods | append: "-short" -%}
+      {%- assign estado = "progreso." | append: o.grupo -%}
+      {%- assign pos = o.puntuacion | plus: 5 | times: 10 -%}
+      <a class="pg-marca" href="#ods-{{ o.ods }}" style="left:{{ pos }}%" title="{{ clave | t }}: {{ estado | t }}">
+        <img src="{{ site.goal_image_base }}/{{ page.language }}/{{ o.ods }}.png" alt="{{ 'progreso.objetivo' | t }} {{ o.ods }}, {{ clave | t }}: {{ estado | t }}">
+      </a>
+      {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </div>
+  <ul class="pg-leyenda pg-leyenda-escala">
+    {%- assign escala = "retroceso_significativo,retroceso_moderado,estancamiento,moderado,significativo" | split: "," -%}
+    {%- for g in escala -%}<li>{% include components/progreso/estado.html grupo=g %}</li>{%- endfor -%}
+  </ul>
+
+  <h2>{{ "progreso.metas" | t }} <small>{{ p.metas.size }} {{ "progreso.total" | t }}</small></h2>
+  {% include components/progreso/barra.html filas=p.metas tamano="pg-grande" %}
+  {% include components/progreso/leyenda.html filas=p.metas %}
+
+  <h2>{{ "progreso.indicadores" | t }} <small>{{ p.indicadores.size }} {{ "progreso.total" | t }}</small></h2>
+  {% include components/progreso/barra.html filas=p.indicadores tamano="pg-grande" %}
+  {% include components/progreso/leyenda.html filas=p.indicadores %}
+
+  <h2>{{ "progreso.detalle" | t }}</h2>
+  <p>{{ "progreso.detalle_ayuda" | t }}</p>
+  {%- for o in p.objetivos -%}
+  {%- assign metas = p.metas | where: "ods", o.ods -%}
+  {%- assign clave = "global_goals." | append: o.ods | append: "-short" -%}
+  <details class="pg-objetivo" id="ods-{{ o.ods }}">
+    <summary>
+      <img src="{{ site.goal_image_base }}/{{ page.language }}/{{ o.ods }}.png" alt="" width="70" height="70">
+      <span class="pg-resumen">
+        <span class="pg-nombre">{{ o.ods }}. {{ clave | t }}</span>
+        {% include components/progreso/estado.html grupo=o.grupo %}
+        <span class="pg-nota">{{ "progreso.puntuacion" | t }}: {% assign x = o.puntuacion | round: 2 %}{% if page.language == "es" %}{{ x | replace: ".", "," }}{% else %}{{ x }}{% endif %} · {{ o.metas_evaluadas }} {{ "progreso.de" | t }} {{ o.metas_totales }} {{ "progreso.metas_evaluadas" | t }}</span>
+        {% include components/progreso/barra.html filas=metas %}
+      </span>
+    </summary>
+    {%- for m in metas -%}
+    {%- assign clave = m.meta | replace: ".", "-" | prepend: "global_targets." | append: "-title" -%}
+    <div class="pg-meta">
+      <div class="pg-fila">
+        <h3>{{ "progreso.meta" | t }} {{ m.meta }}</h3>
+        <p>{{ clave | t }}</p>
+        {% include components/progreso/estado.html grupo=m.grupo %}
+      </div>
+      {%- assign indicadores = p.indicadores | where: "meta", m.meta -%}
+      {%- for i in indicadores -%}
+      {%- assign clave = i.indicador | replace: ".", "-" | prepend: "global_indicators." | append: "-title" -%}
+      {%- assign titulo = clave | t -%}
+      <div class="pg-fila pg-indicador">
+        <h4>{{ i.indicador }}</h4>
+        <div>
+          {% if titulo != clave %}<p>{{ titulo }}</p>{% endif %}
+          {%- assign series = p.subindicadores | where: "indicador", i.indicador -%}
+          {%- if series.size > 0 -%}
+          <ul>
+            {%- for s in series -%}
+            {%- assign slug = s.codigo | replace: ".", "-" -%}
+            {%- assign clave = slug | prepend: "regional_indicators." | append: "-title" -%}
+            {%- assign nombre = clave | t -%}
+            {%- if nombre == clave -%}{%- assign nombre = s.nombre -%}{%- endif -%}
+            {%- assign estado = "progreso." | append: s.grupo -%}
+            <li><span class="pg-color pg-{{ s.grupo }}" title="{{ estado | t }}"></span>
+              <span>{{ s.codigo }} {% if meta_web[slug] %}<a href="{{ page.baseurl }}{{ slug }}">{{ nombre }}</a>{% else %}{{ nombre }}{% endif %}
+              <span class="pg-nota">{{ estado | t }}{% if s.anio_base and s.anio_base != "" and s.anio_ultimo and s.anio_ultimo != "" %}, {{ s.anio_base }}-{{ s.anio_ultimo }}{% endif %}</span></span></li>
+            {%- endfor -%}
+          </ul>
+          {%- endif -%}
+        </div>
+        {% include components/progreso/estado.html grupo=i.grupo %}
+      </div>
+      {%- endfor -%}
+    </div>
+    {%- endfor -%}
+  </details>
+  {%- endfor -%}
+  <p class="pg-nota">{{ "progreso.fuente" | t }}</p>
+</div>
+<script src="{{ site.baseurl }}/assets/js/progreso.js?v={{ site.time | date: '%Y%m%d%H%M%S' }}"></script>
+{% include footer.html %}

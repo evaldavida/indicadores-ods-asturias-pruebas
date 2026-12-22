@@ -122,6 +122,8 @@ collections:
 menu:
   - path: /  #/goals
     translation_key: general.goals
+  - path: /progreso
+    translation_key: progreso.menu
   - path: /reporting-status
     translation_key: menu.reporting_status
   - path: /about

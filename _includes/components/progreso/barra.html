@@ -1,0 +1,11 @@
+{%- comment -%} Barra apilada. Parámetros: filas, tamano (grande o nada) {%- endcomment -%}
+{%- assign orden = "significativo,moderado,estancamiento,retroceso_moderado,retroceso_significativo,no_evaluable,sin_datos,no_aplicable" | split: "," -%}
+<div class="pg-barra {{ include.tamano }}">
+{%- for g in orden -%}
+  {%- assign n = include.filas | where: "grupo", g | size -%}
+  {%- if n > 0 -%}
+  {%- assign clave = "progreso." | append: g -%}
+  <span class="pg-tramo pg-{{ g }}" style="flex-grow:{{ n }}" title="{{ clave | t }}: {{ n }}"><span class="sr-only">{{ clave | t }}: </span>{{ n }}</span>
+  {%- endif -%}
+{%- endfor -%}
+</div>

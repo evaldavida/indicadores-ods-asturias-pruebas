@@ -1,0 +1,26 @@
+menu: Progreso
+titulo: Estadísticas de progreso
+intro: Esta página resume el avance de Asturias hacia los Objetivos de Desarrollo Sostenible desde 2015. Cada indicador se compara con la dirección deseada o con su meta para 2030, y los resultados se agregan en metas y objetivos con la metodología de Eustat.
+metodologia: Consultar la metodología de Eustat
+objetivos: Progreso de objetivos
+objetivos_ayuda: Cada icono está situado según la puntuación del objetivo, de −5 (retroceso) a +5 (progreso). Pulse un icono para ver sus metas e indicadores.
+metas: Progreso de metas
+indicadores: Progreso de indicadores
+detalle: Detalle por objetivo
+detalle_ayuda: Despliegue un objetivo para ver sus metas, sus indicadores y las series de Asturias que se han utilizado.
+objetivo: Objetivo
+meta: Meta
+puntuacion: Puntuación
+metas_evaluadas: metas evaluadas
+de: de
+total: en total
+sin_series: Sin series de Asturias
+fuente: Elaborado por SADEI con la metodología de Eustat.
+significativo: Progreso significativo o meta alcanzada
+moderado: Progreso moderado
+estancamiento: Estancamiento
+retroceso_moderado: Retroceso moderado o progreso insuficiente
+retroceso_significativo: Retroceso significativo
+no_evaluable: No evaluable
+sin_datos: Datos no disponibles
+no_aplicable: No aplicable
