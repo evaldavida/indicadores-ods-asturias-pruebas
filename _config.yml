@@ -1,6 +1,7 @@
 # Jekyll configuration for Open SDG platform
 
-baseurl: "/indicadores-ods-asturias"
+baseurl: "/indicadores-ods-asturias-pruebas"
+pruebas: true # muestra el aviso de web de pruebas y pide a los buscadores que no la indexen
 remote_data_prefix: "https://sadeiasturias.github.io/asturias-datos/"
 data_edit_url: http://prose.io/#sadeiasturias/asturias-datos/edit/develop/data/indicator_[id].csv
 metadata_edit_url: http://prose.io/#sadeiasturias/asturias-datos/edit/develop/meta/[id].md
@@ -58,7 +59,7 @@ create_pages:
       layout: search
 
 analytics:
-  ga_prod: 'UA-150215-1' #general de sadei.es; 'G-K2V2BMPZL7' #específica para web ods 
+  ga_prod: '' # sin estadísticas de visitas en pruebas; en la web real: 'UA-150215-1' #general de sadei.es; 'G-K2V2BMPZL7' #específica para web ods 
 
 # Sticky share buttons (facebook, twitter and email)
 #sharethis_property: '5d279253faeee40012f195e1'
@@ -187,3 +188,4 @@ exclude:
   - README
   - README.md
   - LICENSE
+  - LEEME-PRUEBAS.md
