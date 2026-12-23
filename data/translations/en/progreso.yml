@@ -11,7 +11,6 @@ detalle: Detail by goal
 detalle_ayuda: Expand a goal to see its targets, indicators and the Asturian series used.
 objetivo: Goal
 meta: Target
-puntuacion: Score
 metas_evaluadas: targets assessed
 de: of
 total: in total
@@ -21,9 +20,21 @@ moderado: Moderate progress
 estancamiento: Stagnation
 retroceso_moderado: Moderate deterioration or insufficient progress
 retroceso_significativo: Significant deterioration
-no_evaluable: Not assessable
-sin_datos: Data not available
-no_aplicable: Not applicable
+sin_evaluar: Not assessed
+metas_sin_evaluar: Targets not assessed
+serie_no_publicada: series not published on the indicators website
+serie_derivada: series calculated from others
+puntos: points
+leyenda: Levels of progress
+corto:
+  retroceso_significativo: Significant deterioration
+  retroceso_moderado: Moderate deterioration
+  estancamiento: Stagnation
+  moderado: Moderate progress
+  significativo: Significant progress
+matiz:
+  retroceso_moderado: or insufficient progress
+  significativo: or target met
 nombres:
   3-4-1-S: Mortality from cardiovascular disease, cancer, diabetes and chronic respiratory disease (sum of the four rates)
   8-5-1-BG: Gender gap in average hourly earnings
