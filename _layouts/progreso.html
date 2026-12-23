@@ -6,7 +6,9 @@
 
 <div id="main-content" class="container progreso" role="main">
   <h1>{{ "progreso.titulo" | t }}</h1>
-  <p>{{ "progreso.intro" | t }} <a href="https://sdg.eustat.eus/es/metodologia/">{{ "progreso.metodologia" | t }}</a>.</p>
+  <p>{{ "progreso.intro" | t }} <a href="#metodologia">{{ "progreso.ver_metodologia" | t }}</a>.</p>
+  {%- assign formato = site.date_formats.standard[page.language] %}
+  <p class="pg-nota">{{ "progreso.fecha" | t }}: {{ p.informacion.first.fecha | date: formato }}</p>
 
   <h2>{{ "progreso.objetivos" | t }}</h2>
   <p>{{ "progreso.objetivos_ayuda" | t }}</p>
@@ -36,6 +38,10 @@
   <h2>{{ "progreso.indicadores" | t }} <small>{{ p.indicadores.size }} {{ "progreso.total" | t }}</small></h2>
   {% include components/progreso/barra.html filas=p.indicadores tamano="pg-grande" %}
   {% include components/progreso/leyenda.html filas=p.indicadores %}
+  {%- assign adicionales = p.indicadores | where: "adicional", "si" %}
+  {%- if adicionales.size > 0 %}
+  <p class="pg-nota">{{ "progreso.incluye_adicionales" | t }}: {{ adicionales | map: "indicador" | join: ", " }}.</p>
+  {%- endif %}
 
   <h2>{{ "progreso.detalle" | t }}</h2>
   <p>{{ "progreso.detalle_ayuda" | t }}</p>
@@ -67,7 +73,12 @@
       <div class="pg-fila pg-indicador">
         <h4>{{ i.indicador }}</h4>
         <div>
-          {% if titulo != clave %}<p>{{ titulo }}</p>{% endif %}
+          {%- if titulo == clave -%}
+            {%- assign clave = i.indicador | replace: ".", "-" | prepend: "progreso.nombres." -%}
+            {%- assign titulo = clave | t -%}
+            {%- if titulo == clave -%}{%- assign titulo = i.nombre -%}{%- endif -%}
+          {%- endif -%}
+          <p>{{ titulo }}{% if i.adicional == "si" %} <span class="pg-adicional">{{ "progreso.adicional" | t }}</span>{% endif %}</p>
           {%- assign series = p.subindicadores | where: "indicador", i.indicador -%}
           {%- if series.size > 0 -%}
           <ul>
@@ -75,11 +86,18 @@
             {%- assign slug = s.codigo | replace: ".", "-" -%}
             {%- assign clave = slug | prepend: "regional_indicators." | append: "-title" -%}
             {%- assign nombre = clave | t -%}
-            {%- if nombre == clave -%}{%- assign nombre = s.nombre -%}{%- endif -%}
+            {%- if nombre == clave -%}
+              {%- assign clave = slug | prepend: "progreso.nombres." -%}
+              {%- assign nombre = clave | t -%}
+              {%- if nombre == clave -%}{%- assign nombre = s.nombre -%}{%- endif -%}
+            {%- endif -%}
             {%- assign estado = "progreso." | append: s.grupo -%}
             <li><span class="pg-color pg-{{ s.grupo }}" title="{{ estado | t }}"></span>
               <span>{{ s.codigo }} {% if meta_web[slug] %}<a href="{{ page.baseurl }}{{ slug }}">{{ nombre }}</a>{% else %}{{ nombre }}{% endif %}
-              <span class="pg-nota">{{ estado | t }}{% if s.anio_base and s.anio_base != "" and s.anio_ultimo and s.anio_ultimo != "" %}, {{ s.anio_base }}-{{ s.anio_ultimo }}{% endif %}</span></span></li>
+              <span class="pg-nota">{{ estado | t }}{% if s.anio_base and s.anio_base != "" and s.anio_ultimo and s.anio_ultimo != "" %}, {{ s.anio_base }}-{{ s.anio_ultimo }}{% endif %}</span>
+              {%- assign avisos = s.avisos | split: " " -%}
+              {%- for a in avisos -%}{%- assign clave = "progreso.avisos." | append: a -%}<span class="pg-nota pg-aviso">{{ clave | t }}</span>{%- endfor -%}
+              </span></li>
             {%- endfor -%}
           </ul>
           {%- endif -%}
@@ -91,6 +109,18 @@
     {%- endfor -%}
   </details>
   {%- endfor -%}
+
+  <h2 id="metodologia">{{ "progreso.metodologia.titulo" | t }}</h2>
+  <p>{{ "progreso.metodologia.intro" | t }} <a href="https://sdg.eustat.eus/es/metodologia/">{{ "progreso.metodologia.enlace" | t }}</a>.</p>
+  {%- assign textos = site.data.translations[page.language].progreso.metodologia %}
+  <ul class="pg-metodologia">
+    {%- for r in textos.reglas %}<li><strong>{{ r.nombre }}.</strong> {{ r.texto }}</li>{% endfor -%}
+  </ul>
+  <h3>{{ textos.titulo_propias }}</h3>
+  <p>{{ textos.intro_propias }}</p>
+  <ul class="pg-metodologia">
+    {%- for r in textos.propias %}<li><strong>{{ r.nombre }}.</strong> {{ r.texto }}</li>{% endfor -%}
+  </ul>
   <p class="pg-nota">{{ "progreso.fuente" | t }}</p>
 </div>
 <script src="{{ site.baseurl }}/assets/js/progreso.js?v={{ site.time | date: '%Y%m%d%H%M%S' }}"></script>
