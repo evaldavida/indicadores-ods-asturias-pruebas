@@ -69,9 +69,7 @@ guardar(data.frame(meta = m$meta, ods = m$ods, puntuacion = num(m$puntuacion),
 i <- leer("indicadores")
 guardar(data.frame(indicador = i$indicador, meta = i$meta, ods = sub("\\..*$", "", i$meta),
                    puntuacion = num(i$puntuacion), grupo = agrupar(i$categoria),
-                   nombre = marco$nombre_indicador[match(i$indicador, marco$indicador)],
-                   # Los indicadores fuera de la lista de la ONU llevan una A (8.5.A1).
-                   adicional = ifelse(grepl("\\.A[0-9]+$", i$indicador), "si", "")), "indicadores")
+                   nombre = marco$nombre_indicador[match(i$indicador, marco$indicador)]), "indicadores")
 
 s <- leer("subindicadores")
 s <- s[s$categoria != "excluido", ]

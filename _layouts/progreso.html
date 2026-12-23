@@ -38,10 +38,6 @@
   <h2>{{ "progreso.indicadores" | t }} <small>{{ p.indicadores.size }} {{ "progreso.total" | t }}</small></h2>
   {% include components/progreso/barra.html filas=p.indicadores tamano="pg-grande" %}
   {% include components/progreso/leyenda.html filas=p.indicadores %}
-  {%- assign adicionales = p.indicadores | where: "adicional", "si" %}
-  {%- if adicionales.size > 0 %}
-  <p class="pg-nota">{{ "progreso.incluye_adicionales" | t }}: {{ adicionales | map: "indicador" | join: ", " }}.</p>
-  {%- endif %}
 
   <h2>{{ "progreso.detalle" | t }}</h2>
   <p>{{ "progreso.detalle_ayuda" | t }}</p>
@@ -78,7 +74,7 @@
             {%- assign titulo = clave | t -%}
             {%- if titulo == clave -%}{%- assign titulo = i.nombre -%}{%- endif -%}
           {%- endif -%}
-          <p>{{ titulo }}{% if i.adicional == "si" %} <span class="pg-adicional">{{ "progreso.adicional" | t }}</span>{% endif %}</p>
+          <p>{{ titulo }}</p>
           {%- assign series = p.subindicadores | where: "indicador", i.indicador -%}
           {%- if series.size > 0 -%}
           <ul>

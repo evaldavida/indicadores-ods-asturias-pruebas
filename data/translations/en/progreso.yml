@@ -15,8 +15,6 @@ puntuacion: Score
 metas_evaluadas: targets assessed
 de: of
 total: in total
-adicional: Additional indicator
-incluye_adicionales: Includes additional indicators for Asturias that are not on the UN list
 fuente: Prepared by SADEI based on Eustat's methodology.
 significativo: Significant progress or target met
 moderado: Moderate progress
@@ -27,7 +25,6 @@ no_evaluable: Not assessable
 sin_datos: Data not available
 no_aplicable: Not applicable
 nombres:
-  8-5-A1: Gender gaps in employment
   3-4-1-S: Mortality from cardiovascular disease, cancer, diabetes and chronic respiratory disease (sum of the four rates)
   8-5-1-BG: Gender gap in average hourly earnings
 avisos:
@@ -54,5 +51,5 @@ metodologia:
       texto: For series that are already a rate, such as growth in GDP per capita, the average yearly growth is scored, not whether growth is speeding up or slowing down.
     - nombre: Near-perfect values
       texto: If a percentage is meant to reach 100% (or 99.9%), it counts as met from 99.5%. If it is meant to fall to 0% (or 0.1%), from 0.5%.
-    - nombre: Additional indicators
-      texto: Indicator 8.5.A1, on gender gaps in employment, has been added. It is not on the UN list and counts towards target 8.5.
+    - nombre: How series are assigned
+      texto: Each series is assessed under the UN indicator it is assigned to, even if it is only an approximation. For example, gender gaps in employment count towards 8.5.2, on unemployment.

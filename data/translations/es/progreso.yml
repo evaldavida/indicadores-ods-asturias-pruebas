@@ -15,8 +15,6 @@ puntuacion: Puntuación
 metas_evaluadas: metas evaluadas
 de: de
 total: en total
-adicional: Indicador adicional
-incluye_adicionales: Incluye indicadores adicionales de Asturias, que no están en la lista de la ONU
 fuente: Elaborado por SADEI a partir de la metodología de Eustat.
 significativo: Progreso significativo o meta alcanzada
 moderado: Progreso moderado
@@ -27,7 +25,6 @@ no_evaluable: No evaluable
 sin_datos: Datos no disponibles
 no_aplicable: No aplicable
 nombres:
-  8-5-A1: Brechas de género en el empleo
   3-4-1-S: Mortalidad por enfermedades cardiovasculares, cáncer, diabetes y enfermedades respiratorias crónicas (suma de las cuatro tasas)
   8-5-1-BG: Brecha de género en el ingreso medio por hora
 avisos:
@@ -54,5 +51,5 @@ metodologia:
       texto: En series que ya son una tasa, como el crecimiento del PIB por habitante, se puntúa cuánto se ha crecido de media al año, no si el crecimiento se acelera o se frena.
     - nombre: Valores casi perfectos
       texto: Si la meta de un porcentaje es llegar al 100 % (o al 99,9 %), se da por alcanzada desde el 99,5 %. Si es bajar a 0 % (o al 0,1 %), desde el 0,5 %.
-    - nombre: Indicadores adicionales
-      texto: Se añade el 8.5.A1, sobre brechas de género en el empleo, que no está en la lista de la ONU. Cuenta en la meta 8.5.
+    - nombre: Asignación de las series
+      texto: Cada serie se evalúa en el indicador de la ONU al que está asignada, aunque solo sea una aproximación. Por ejemplo, las brechas de género en el empleo cuentan en el 8.5.2, sobre desempleo.
