@@ -1,7 +1,8 @@
 menu: Progreso
 titulo: Estadísticas de progreso
-intro: Esta página resume el avance de Asturias hacia los Objetivos de Desarrollo Sostenible desde 2015. Cada indicador se compara con la dirección deseada o con su meta para 2030, y los resultados se agregan en metas y objetivos con la metodología de Eustat.
-metodologia: Consultar la metodología de Eustat
+intro: Esta página resume el avance de Asturias hacia los Objetivos de Desarrollo Sostenible desde 2015 o el año más próximo con datos. Cada indicador se compara con la dirección deseada o con su meta para 2030, y los resultados se agregan en metas y objetivos. Se sigue la metodología de Eustat, con algunas reglas propias.
+ver_metodologia: Ver cómo se mide
+fecha: Fecha de los resultados
 objetivos: Progreso de objetivos
 objetivos_ayuda: Cada icono está situado según la puntuación del objetivo, de −5 (retroceso) a +5 (progreso). Pulse un icono para ver sus metas e indicadores.
 metas: Progreso de metas
@@ -14,8 +15,9 @@ puntuacion: Puntuación
 metas_evaluadas: metas evaluadas
 de: de
 total: en total
-sin_series: Sin series de Asturias
-fuente: Elaborado por SADEI con la metodología de Eustat.
+adicional: Indicador adicional
+incluye_adicionales: Incluye indicadores adicionales de Asturias, que no están en la lista de la ONU
+fuente: Elaborado por SADEI a partir de la metodología de Eustat.
 significativo: Progreso significativo o meta alcanzada
 moderado: Progreso moderado
 estancamiento: Estancamiento
@@ -24,3 +26,33 @@ retroceso_significativo: Retroceso significativo
 no_evaluable: No evaluable
 sin_datos: Datos no disponibles
 no_aplicable: No aplicable
+nombres:
+  8-5-A1: Brechas de género en el empleo
+  3-4-1-S: Mortalidad por enfermedades cardiovasculares, cáncer, diabetes y enfermedades respiratorias crónicas (suma de las cuatro tasas)
+  8-5-1-BG: Brecha de género en el ingreso medio por hora
+avisos:
+  registrados: Son casos registrados. Un aumento puede deberse en parte a que se denuncia más.
+  contrario: 'Se puntúa en positivo, con el porcentaje contrario (100 menos este valor). Si este porcentaje sube, es un retroceso.'
+  azar: Hay pocos casos al año y el cambio no es estadísticamente significativo, por lo que cuenta como estancamiento.
+metodologia:
+  titulo: Cómo se mide el progreso
+  intro: El cálculo sigue el método de Eustat, que da a cada indicador, meta y objetivo una puntuación de −5 a +5.
+  enlace: Consultar la metodología de Eustat
+  reglas:
+    - nombre: Series sin meta numérica
+      texto: Se calcula cuánto cambian de media al año en la dirección deseada. Un 1 % o más es progreso significativo; entre el 0,1 % y el 1 %, moderado; entre −0,1 % y 0,1 %, estancamiento. Los retrocesos se miden igual, en sentido contrario.
+    - nombre: Series con meta para 2030
+      texto: Se compara el ritmo real con el necesario para llegar a la meta. Con el 95 % o más, la meta está alcanzada o en vías; entre el 60 % y el 95 %, el progreso es moderado; por debajo, insuficiente. Si la serie se aleja de la meta, es un retroceso.
+    - nombre: Metas y objetivos
+      texto: La puntuación de un indicador es la media de sus series; la de una meta, la de sus indicadores; y la de un objetivo, la de sus metas. Una meta solo se evalúa si al menos la mitad de sus indicadores tienen resultado con datos de 2021 o posteriores.
+  titulo_propias: Reglas propias de Asturias
+  intro_propias: Estas reglas no son de Eustat. Además, en algunos indicadores se usan series, metas o direcciones distintas de las suyas.
+  propias:
+    - nombre: Sucesos poco frecuentes
+      texto: En algunas series con menos de 20 casos al año de media, como los homicidios, un solo año puede cambiar el resultado. Por eso se comparan los tres primeros años con los tres últimos. Si la diferencia puede deberse al azar (prueba de Poisson, 5 %), cuenta como estancamiento; si no, se puntúa con la media de esos años.
+    - nombre: Tasas de crecimiento
+      texto: En series que ya son una tasa, como el crecimiento del PIB por habitante, se puntúa cuánto se ha crecido de media al año, no si el crecimiento se acelera o se frena.
+    - nombre: Valores casi perfectos
+      texto: Si la meta de un porcentaje es llegar al 100 % (o al 99,9 %), se da por alcanzada desde el 99,5 %. Si es bajar a 0 % (o al 0,1 %), desde el 0,5 %.
+    - nombre: Indicadores adicionales
+      texto: Se añade el 8.5.A1, sobre brechas de género en el empleo, que no está en la lista de la ONU. Cuenta en la meta 8.5.
