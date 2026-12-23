@@ -1,7 +1,8 @@
 menu: Progress
 titulo: Progress statistics
-intro: This page summarises the progress of Asturias towards the Sustainable Development Goals since 2015. Each indicator is compared with its desired direction or its 2030 target value, and results are aggregated into targets and goals following Eustat's methodology.
-metodologia: See Eustat's methodology (in Spanish)
+intro: This page summarises the progress of Asturias towards the Sustainable Development Goals since 2015 or the nearest year with data. Each indicator is compared with its desired direction or its 2030 target value, and results are aggregated into targets and goals. It follows Eustat's methodology, with some rules of our own.
+ver_metodologia: See how progress is measured
+fecha: Date of results
 objetivos: Progress by goal
 objetivos_ayuda: Each icon is placed by the goal's score, from −5 (deterioration) to +5 (progress). Select an icon to see its targets and indicators.
 metas: Progress of targets
@@ -14,8 +15,9 @@ puntuacion: Score
 metas_evaluadas: targets assessed
 de: of
 total: in total
-sin_series: No series for Asturias
-fuente: Prepared by SADEI following Eustat's methodology.
+adicional: Additional indicator
+incluye_adicionales: Includes additional indicators for Asturias that are not on the UN list
+fuente: Prepared by SADEI based on Eustat's methodology.
 significativo: Significant progress or target met
 moderado: Moderate progress
 estancamiento: Stagnation
@@ -24,3 +26,33 @@ retroceso_significativo: Significant deterioration
 no_evaluable: Not assessable
 sin_datos: Data not available
 no_aplicable: Not applicable
+nombres:
+  8-5-A1: Gender gaps in employment
+  3-4-1-S: Mortality from cardiovascular disease, cancer, diabetes and chronic respiratory disease (sum of the four rates)
+  8-5-1-BG: Gender gap in average hourly earnings
+avisos:
+  registrados: These are recorded cases. An increase may be partly due to more reporting.
+  contrario: 'Scored in positive terms, using the opposite percentage (100 minus this value). If this percentage rises, it is a deterioration.'
+  azar: There are few cases per year and the change is not statistically significant, so it counts as stagnation.
+metodologia:
+  titulo: How progress is measured
+  intro: The calculation follows Eustat's method, which gives each indicator, target and goal a score from −5 to +5.
+  enlace: See Eustat's methodology (in Spanish)
+  reglas:
+    - nombre: Series without a target value
+      texto: The average yearly change in the desired direction is calculated. 1% or more is significant progress; between 0.1% and 1%, moderate; between −0.1% and 0.1%, stagnation. Deterioration is measured in the same way, in the opposite direction.
+    - nombre: Series with a 2030 target value
+      texto: The actual pace is compared with the pace needed to reach the target value. At 95% or more, it is met or on track; between 60% and 95%, progress is moderate; below that, insufficient. If the series moves away from the target value, it is a deterioration.
+    - nombre: Targets and goals
+      texto: An indicator's score is the average of its series; a target's, that of its indicators; and a goal's, that of its targets. A target is only assessed if at least half of its indicators have a result with data from 2021 or later.
+  titulo_propias: Rules specific to Asturias
+  intro_propias: These rules are not Eustat's. In addition, some indicators use different series, target values or directions.
+  propias:
+    - nombre: Rare events
+      texto: In some series with fewer than 20 cases a year on average, such as homicides, a single year can change the result. The first three years are therefore compared with the last three. If the difference may be due to chance (Poisson test, 5%), it counts as stagnation; otherwise, the average of those years is scored.
+    - nombre: Growth rates
+      texto: For series that are already a rate, such as growth in GDP per capita, the average yearly growth is scored, not whether growth is speeding up or slowing down.
+    - nombre: Near-perfect values
+      texto: If a percentage is meant to reach 100% (or 99.9%), it counts as met from 99.5%. If it is meant to fall to 0% (or 0.1%), from 0.5%.
+    - nombre: Additional indicators
+      texto: Indicator 8.5.A1, on gender gaps in employment, has been added. It is not on the UN list and counts towards target 8.5.

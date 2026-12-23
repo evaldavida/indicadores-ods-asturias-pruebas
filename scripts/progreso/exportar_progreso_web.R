@@ -1,4 +1,4 @@
-# Pasa los resultados del cálculo del progreso ODS a los cuatro CSV que lee la
+# Pasa los resultados del cálculo del progreso ODS a los cinco CSV que lee la
 # pestaña "Progreso" de la web (carpeta data/progreso de este proyecto).
 #
 # Uso: 1) ejecutar antes calcular_progreso_ODS.R
@@ -48,7 +48,15 @@ guardar <- function(d, nombre) {
 }
 
 dir.create(carpeta_web, recursive = TRUE, showWarnings = FALSE)
-nombres <- as.data.frame(readxl::read_excel(configuracion, sheet = "subindicadores", col_types = "text"))
+hoja <- function(nombre) as.data.frame(readxl::read_excel(configuracion, sheet = nombre, col_types = "text"))
+series <- hoja("subindicadores")
+marco <- hoja("marco_indicadores")
+
+# Fecha de los resultados: la del último progreso_ODS_Asturias_AAAAMMDD.xlsx.
+libros <- list.files(file.path(carpeta_calculo, "resultados"), "^progreso_ODS_Asturias_[0-9]{8}\\.xlsx$")
+if (length(libros) == 0) stop("No hay ningún progreso_ODS_Asturias_AAAAMMDD.xlsx en la carpeta de resultados")
+fecha <- as.Date(gsub("[^0-9]", "", max(libros)), "%Y%m%d")
+guardar(data.frame(fecha = format(fecha, "%Y-%m-%d")), "informacion")
 
 o <- leer("objetivos")
 guardar(data.frame(ods = o$ods, puntuacion = num(o$puntuacion), grupo = agrupar(o$categoria),
@@ -60,14 +68,28 @@ guardar(data.frame(meta = m$meta, ods = m$ods, puntuacion = num(m$puntuacion),
 
 i <- leer("indicadores")
 guardar(data.frame(indicador = i$indicador, meta = i$meta, ods = sub("\\..*$", "", i$meta),
-                   puntuacion = num(i$puntuacion), grupo = agrupar(i$categoria)), "indicadores")
+                   puntuacion = num(i$puntuacion), grupo = agrupar(i$categoria),
+                   nombre = marco$nombre_indicador[match(i$indicador, marco$indicador)],
+                   # Los indicadores fuera de la lista de la ONU llevan una A (8.5.A1).
+                   adicional = ifelse(grepl("\\.A[0-9]+$", i$indicador), "si", "")), "indicadores")
 
 s <- leer("subindicadores")
 s <- s[s$categoria != "excluido", ]
+f <- match(s$codigo, series$codigo)
+if (anyNA(f)) stop("Series sin configurar: ", paste(s$codigo[is.na(f)], collapse = ", "))
+# Avisos que la pestaña muestra junto a la serie (textos en data/translations).
+contiene <- function(x, texto) !is.na(x) & grepl(texto, x, fixed = TRUE)
+registrados <- contiene(series$justificacion[f], "Son casos registrados")
+contrario <- !is.na(series$transformacion[f]) & gsub(" ", "", series$transformacion[f]) == "100-x" &
+  series$direccion[f] == "ascenso"
+azar <- contiene(s$nota, "cambio no significativo")
+avisos <- trimws(paste(ifelse(registrados, "registrados", ""), ifelse(contrario, "contrario", ""),
+                       ifelse(azar, "azar", "")))
+avisos <- gsub(" +", " ", avisos)
 guardar(data.frame(codigo = s$codigo, indicador = s$indicador,
-                   nombre = nombres$nombre[match(s$codigo, nombres$codigo)],
+                   nombre = series$nombre[f],
                    anio_base = s$anio_base, anio_ultimo = s$anio_ultimo,
-                   grupo = agrupar(s$categoria)), "subindicadores")
+                   grupo = agrupar(s$categoria), avisos = avisos), "subindicadores")
 
 cat("Exportados", nrow(o), "objetivos,", nrow(m), "metas,", nrow(i), "indicadores y",
     nrow(s), "subindicadores a", carpeta_web, "\n")
