@@ -25,22 +25,21 @@
 .pg-leyenda-texto { display: block; text-align: center; padding: 4px 4px 0; }
 .pg-matiz { color: #595959; }
 
-/* Escala de los 17 objetivos. progreso.js coloca los iconos y dibuja las líneas. */
-.pg-escala-zona { position: relative; z-index: 0; margin: 16px 0 0; }
-.pg-escala { position: absolute; left: var(--margen, 40px); right: var(--margen, 40px); height: 44px; border-radius: 4px;
+/* Objetivos ordenados de más a menos progreso, con cada icono situado en su puntuación */
+.pg-orden { --icono: 50px; position: relative; list-style: none; margin: 16px 0 0; padding: 16px calc(var(--icono) / 2) 6px; }
+.pg-orden::before, .pg-orden::after { content: ""; position: absolute; top: 0; left: calc(var(--icono) / 2); right: calc(var(--icono) / 2); }
+.pg-orden::before { height: 10px; border-radius: 4px 4px 0 0;
   background: linear-gradient(to right, #cf334e 25%, #ff7f27 25% 47.5%, #fec329 47.5% 52.5%, #b3d37a 52.5% 75%, #45ba80 75%); }
-.pg-lineas { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; }
-.pg-lineas path { fill: none; stroke: #333; stroke-width: 1.5; }
-.pg-lineas circle { fill: #333; }
-.pg-marca, .pg-marca:hover, .pg-marca:focus { text-decoration: none; }
-.pg-marca { position: absolute; display: block; }
-.pg-marca img { display: block; width: 100%; height: 100%; border-radius: 3px; }
-.pg-marca:hover, .pg-marca:focus { outline: 3px solid #1a1a1a; outline-offset: 1px; z-index: 5; }
-/* En pantallas estrechas el icono no se lee: se usa el número con el color del objetivo. */
-.pg-numero { display: none; height: 100%; align-items: center; justify-content: center; border-radius: 3px; color: #fff; font-size: 17px; font-weight: bold; }
-.pg-numero-oscuro { color: #1a1a1a; }
-.pg-solo-numero .pg-marca img { position: absolute; left: 0; top: 0; opacity: 0; }
-.pg-solo-numero .pg-numero { display: flex; }
+.pg-orden::after { bottom: 0; z-index: -1; top: 10px;
+  background: linear-gradient(to right, #fbecee 25%, #fff1e7 25% 47.5%, #fff6dc 47.5% 52.5%, #f4f9ea 52.5% 75%, #e6f5ed 75%); }
+.pg-orden { z-index: 0; }
+.pg-marca { position: relative; display: flex; align-items: center; min-height: calc(var(--icono) + 4px); color: #1a1a1a; text-decoration: none; }
+.pg-marca:hover, .pg-marca:focus { color: #1a1a1a; text-decoration: none; background: rgba(0, 0, 0, .07); }
+.pg-marca:hover .pg-rotulo, .pg-marca:focus .pg-rotulo { text-decoration: underline; }
+.pg-marca img { position: absolute; left: calc(var(--pos) - var(--icono) / 2); width: var(--icono); height: var(--icono); border-radius: 3px; }
+.pg-rotulo { width: calc(var(--pos) - var(--icono) / 2 - 12px); text-align: right; line-height: 1.25; }
+.pg-marca-izquierda .pg-rotulo { width: auto; margin-left: calc(var(--pos) + var(--icono) / 2 + 12px); text-align: left; }
+.pg-rotulo strong { margin-left: 6px; font-size: 18px; }
 
 /* Barras de reparto */
 .pg-reparto { display: flex; align-items: center; gap: 6px 16px; width: 100%; }
@@ -102,6 +101,9 @@
   .pg-tono { height: 18px; line-height: 18px; font-size: 10px; }
   .pg-leyenda-texto { padding: 3px 0 0; }
   .pg-matiz { display: none; }
+  .pg-orden { --icono: 38px; }
+  .pg-rotulo { width: calc(var(--pos) - var(--icono) / 2 - 6px); font-size: 13px; }
+  .pg-rotulo strong { margin-left: 2px; font-size: 15px; }
   .pg-grande { flex-wrap: wrap; }
   .pg-grande .pg-barra { flex-basis: 100%; }
   .pg-objetivo > summary { gap: 10px; }
@@ -128,5 +130,4 @@ body.contrast-high .progreso .pg-nota, body.contrast-high .progreso .pg-matiz, b
 body.contrast-high .progreso .pg-apagado, body.contrast-high .progreso .pg-apagado p, body.contrast-high .progreso .pg-resto > summary, body.contrast-high .progreso h2 small { color: #fff; }
 body.contrast-high .progreso .pg-retroceso_moderado, body.contrast-high .progreso .pg-estancamiento, body.contrast-high .progreso .pg-moderado,
 body.contrast-high .progreso .pg-significativo, body.contrast-high .progreso :not(.pg-retroceso_significativo) > .pg-signo { color: #000; }
-body.contrast-high .pg-lineas path { stroke: #fff; }
-body.contrast-high .pg-marca:hover, body.contrast-high .pg-marca:focus { outline-color: #fff; }
+body.contrast-high .progreso .pg-marca, body.contrast-high .progreso .pg-marca span, body.contrast-high .progreso .pg-marca strong { color: #000; }
