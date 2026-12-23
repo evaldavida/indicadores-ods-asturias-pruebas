@@ -48,7 +48,6 @@
 .pg-indicador li { display: flex; align-items: baseline; padding: 3px 0; }
 .pg-indicador li .pg-nota { display: block; }
 .pg-aviso { border-left: 3px solid #fec329; padding-left: 8px; margin-top: 2px; }
-.pg-adicional { display: inline-block; border: 1px solid #595959; border-radius: 3px; padding: 0 6px; font-size: 13px; white-space: nowrap; }
 .pg-metodologia li { margin-bottom: 8px; }
 @media (max-width: 767px) {
   .pg-escala-zona { padding: 0 24px; }
