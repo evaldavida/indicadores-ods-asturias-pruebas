@@ -87,7 +87,8 @@ avisos <- gsub(" +", " ", avisos)
 guardar(data.frame(codigo = s$codigo, indicador = s$indicador,
                    nombre = series$nombre[f],
                    anio_base = s$anio_base, anio_ultimo = s$anio_ultimo,
-                   grupo = agrupar(s$categoria), avisos = avisos), "subindicadores")
+                   grupo = agrupar(s$categoria), avisos = avisos,
+                   derivada = ifelse(s$tratamiento == "DERIVADO", "si", "")), "subindicadores")
 
 cat("Exportados", nrow(o), "objetivos,", nrow(m), "metas,", nrow(i), "indicadores y",
     nrow(s), "subindicadores a", carpeta_web, "\n")

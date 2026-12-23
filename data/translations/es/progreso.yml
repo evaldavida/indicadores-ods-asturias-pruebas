@@ -11,7 +11,6 @@ detalle: Detalle por objetivo
 detalle_ayuda: Despliegue un objetivo para ver sus metas, sus indicadores y las series de Asturias que se han utilizado.
 objetivo: Objetivo
 meta: Meta
-puntuacion: Puntuación
 metas_evaluadas: metas evaluadas
 de: de
 total: en total
@@ -21,9 +20,21 @@ moderado: Progreso moderado
 estancamiento: Estancamiento
 retroceso_moderado: Retroceso moderado o progreso insuficiente
 retroceso_significativo: Retroceso significativo
-no_evaluable: No evaluable
-sin_datos: Datos no disponibles
-no_aplicable: No aplicable
+sin_evaluar: Sin evaluar
+metas_sin_evaluar: Metas sin evaluar
+serie_no_publicada: serie no publicada en la web de indicadores
+serie_derivada: serie calculada a partir de otras
+puntos: puntos
+leyenda: Niveles de progreso
+corto:
+  retroceso_significativo: Retroceso significativo
+  retroceso_moderado: Retroceso moderado
+  estancamiento: Estancamiento
+  moderado: Progreso moderado
+  significativo: Progreso significativo
+matiz:
+  retroceso_moderado: o progreso insuficiente
+  significativo: o meta alcanzada
 nombres:
   3-4-1-S: Mortalidad por enfermedades cardiovasculares, cáncer, diabetes y enfermedades respiratorias crónicas (suma de las cuatro tasas)
   8-5-1-BG: Brecha de género en el ingreso medio por hora
