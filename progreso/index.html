@@ -132,7 +132,7 @@ var translations = {
         <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" crossorigin="">
         <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
         <link rel="stylesheet" href="https://cdn.datatables.net/fixedcolumns/3.2.3/css/fixedColumns.dataTables.min.css" crossorigin="">
-        <link rel="stylesheet" href="/indicadores-ods-asturias-pruebas/assets/css/style.css?v=20261223151450">
+        <link rel="stylesheet" href="/indicadores-ods-asturias-pruebas/assets/css/style.css?v=20261223153048">
         <link href="https://fonts.googleapis.com/css?family=Open+Sans|Roboto" rel="stylesheet" crossorigin="">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
@@ -302,7 +302,7 @@ var translations = {
 </header>
 <div id="top" tabindex=-1></div>
 
-<link rel="stylesheet" href="/indicadores-ods-asturias-pruebas/assets/css/progreso.css?v=20261223151450">
+<link rel="stylesheet" href="/indicadores-ods-asturias-pruebas/assets/css/progreso.css?v=20261223153048">
 
 <div id="main-content" class="container progreso" role="main">
   <h1>Estadísticas de progreso</h1>
@@ -313,77 +313,110 @@ var translations = {
 
 
   <h2>Progreso de objetivos</h2>
-  <p>La línea de cada icono señala la puntuación del objetivo, de −5 (retroceso) a +5 (progreso). Pulse un icono para ver sus metas e indicadores.</p>
-  <div class="pg-escala-zona" id="pg-escala">
-    <div class="pg-escala"></div><a class="pg-marca" href="#ods-1" data-puntuacion="1.3998" title="1. Fin de la Pobreza: Progreso moderado (1,40
-)">
-      <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/1.png" alt="Objetivo 1, Fin de la Pobreza: Progreso moderado">
-      <span class="pg-numero" style="background:#E5243B" aria-hidden="true">1</span>
-    </a><a class="pg-marca" href="#ods-2" data-puntuacion="1.6698" title="2. Hambre Cero: Progreso moderado (1,67
-)">
-      <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/2.png" alt="Objetivo 2, Hambre Cero: Progreso moderado">
-      <span class="pg-numero pg-numero-oscuro" style="background:#DDA63A" aria-hidden="true">2</span>
-    </a><a class="pg-marca" href="#ods-3" data-puntuacion="2.7908" title="3. Salud y Bienestar: Progreso significativo (2,79
-)">
-      <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/3.png" alt="Objetivo 3, Salud y Bienestar: Progreso significativo">
-      <span class="pg-numero" style="background:#4C9F38" aria-hidden="true">3</span>
-    </a><a class="pg-marca" href="#ods-4" data-puntuacion="2.8095" title="4. Educación de Calidad: Progreso significativo (2,81
-)">
-      <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/4.png" alt="Objetivo 4, Educación de Calidad: Progreso significativo">
-      <span class="pg-numero" style="background:#C5192D" aria-hidden="true">4</span>
-    </a><a class="pg-marca" href="#ods-5" data-puntuacion="2.5755" title="5. Igualdad de Género: Progreso significativo (2,58
-)">
-      <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/5.png" alt="Objetivo 5, Igualdad de Género: Progreso significativo">
-      <span class="pg-numero" style="background:#FF3A21" aria-hidden="true">5</span>
-    </a><a class="pg-marca" href="#ods-6" data-puntuacion="2.7563" title="6. Agua Limpia y Saneamiento: Progreso significativo (2,76
-)">
-      <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/6.png" alt="Objetivo 6, Agua Limpia y Saneamiento: Progreso significativo">
-      <span class="pg-numero pg-numero-oscuro" style="background:#26BDE2" aria-hidden="true">6</span>
-    </a><a class="pg-marca" href="#ods-7" data-puntuacion="4.5763" title="7. Energía Asequible y No Contaminante: Progreso significativo (4,58
-)">
-      <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/7.png" alt="Objetivo 7, Energía Asequible y No Contaminante: Progreso significativo">
-      <span class="pg-numero pg-numero-oscuro" style="background:#FCC30B" aria-hidden="true">7</span>
-    </a><a class="pg-marca" href="#ods-8" data-puntuacion="2.4344" title="8. Trabajo decente y crecimiento económico: Progreso moderado (2,43
-)">
-      <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/8.png" alt="Objetivo 8, Trabajo decente y crecimiento económico: Progreso moderado">
-      <span class="pg-numero" style="background:#A21942" aria-hidden="true">8</span>
-    </a><a class="pg-marca" href="#ods-9" data-puntuacion="2.5773" title="9. Industria, Innovación e Infraestructura: Progreso significativo (2,58
-)">
-      <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/9.png" alt="Objetivo 9, Industria, Innovación e Infraestructura: Progreso significativo">
-      <span class="pg-numero pg-numero-oscuro" style="background:#FD6925" aria-hidden="true">9</span>
-    </a><a class="pg-marca" href="#ods-10" data-puntuacion="0.1081" title="10. Reducción de las Desigualdades: Estancamiento (0,11
-)">
-      <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/10.png" alt="Objetivo 10, Reducción de las Desigualdades: Estancamiento">
-      <span class="pg-numero" style="background:#DD1367" aria-hidden="true">10</span>
-    </a><a class="pg-marca" href="#ods-11" data-puntuacion="1.4964" title="11. Ciudades y comunidades sostenibles: Progreso moderado (1,50
-)">
-      <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/11.png" alt="Objetivo 11, Ciudades y comunidades sostenibles: Progreso moderado">
-      <span class="pg-numero pg-numero-oscuro" style="background:#FD9D24" aria-hidden="true">11</span>
-    </a><a class="pg-marca" href="#ods-12" data-puntuacion="1.8597" title="12. Producción y Consumo Responsables: Progreso moderado (1,86
-)">
-      <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/12.png" alt="Objetivo 12, Producción y Consumo Responsables: Progreso moderado">
-      <span class="pg-numero pg-numero-oscuro" style="background:#BF8B2E" aria-hidden="true">12</span>
-    </a><a class="pg-marca" href="#ods-13" data-puntuacion="5" title="13. Acción por el Clima: Progreso significativo (5,00
-)">
-      <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/13.png" alt="Objetivo 13, Acción por el Clima: Progreso significativo">
-      <span class="pg-numero" style="background:#3F7E44" aria-hidden="true">13</span>
-    </a><a class="pg-marca" href="#ods-14" data-puntuacion="2.4622" title="14. Vida Submarina: Progreso moderado (2,46
-)">
-      <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/14.png" alt="Objetivo 14, Vida Submarina: Progreso moderado">
-      <span class="pg-numero" style="background:#0A97D9" aria-hidden="true">14</span>
-    </a><a class="pg-marca" href="#ods-15" data-puntuacion="2.5451" title="15. Vida de Ecosistemas Terrestres: Progreso significativo (2,55
-)">
-      <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/15.png" alt="Objetivo 15, Vida de Ecosistemas Terrestres: Progreso significativo">
-      <span class="pg-numero pg-numero-oscuro" style="background:#56C02B" aria-hidden="true">15</span>
-    </a><a class="pg-marca" href="#ods-16" data-puntuacion="0.577" title="16. Paz, justicia e instituciones fuertes: Progreso moderado (0,58
-)">
-      <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/16.png" alt="Objetivo 16, Paz, justicia e instituciones fuertes: Progreso moderado">
-      <span class="pg-numero" style="background:#00689D" aria-hidden="true">16</span>
-    </a><a class="pg-marca" href="#ods-17" data-puntuacion="3.9986" title="17. Alianzas para Lograr los Objetivos: Progreso significativo (4,00
-)">
-      <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/17.png" alt="Objetivo 17, Alianzas para Lograr los Objetivos: Progreso significativo">
-      <span class="pg-numero" style="background:#19486A" aria-hidden="true">17</span>
-    </a></div>
+  <p>Los objetivos van ordenados de más a menos progreso. Cada icono está situado en su puntuación, de −5 (retroceso) a +5 (progreso). Pulse un objetivo para ver sus metas e indicadores.</p>
+  <ol class="pg-orden"><li>
+      <a class="pg-marca" href="#ods-13" style="--pos:100%" title="Progreso significativo">
+        <span class="pg-rotulo">13. Acción por el Clima <strong>5,00
+</strong><span class="sr-only">, Progreso significativo</span></span>
+        <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/13.png" alt="">
+      </a>
+    </li><li>
+      <a class="pg-marca" href="#ods-7" style="--pos:95.763%" title="Progreso significativo">
+        <span class="pg-rotulo">7. Energía Asequible y No Contaminante <strong>4,58
+</strong><span class="sr-only">, Progreso significativo</span></span>
+        <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/7.png" alt="">
+      </a>
+    </li><li>
+      <a class="pg-marca" href="#ods-17" style="--pos:89.986%" title="Progreso significativo">
+        <span class="pg-rotulo">17. Alianzas para Lograr los Objetivos <strong>4,00
+</strong><span class="sr-only">, Progreso significativo</span></span>
+        <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/17.png" alt="">
+      </a>
+    </li><li>
+      <a class="pg-marca" href="#ods-4" style="--pos:78.095%" title="Progreso significativo">
+        <span class="pg-rotulo">4. Educación de Calidad <strong>2,81
+</strong><span class="sr-only">, Progreso significativo</span></span>
+        <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/4.png" alt="">
+      </a>
+    </li><li>
+      <a class="pg-marca" href="#ods-3" style="--pos:77.908%" title="Progreso significativo">
+        <span class="pg-rotulo">3. Salud y Bienestar <strong>2,79
+</strong><span class="sr-only">, Progreso significativo</span></span>
+        <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/3.png" alt="">
+      </a>
+    </li><li>
+      <a class="pg-marca" href="#ods-6" style="--pos:77.563%" title="Progreso significativo">
+        <span class="pg-rotulo">6. Agua Limpia y Saneamiento <strong>2,76
+</strong><span class="sr-only">, Progreso significativo</span></span>
+        <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/6.png" alt="">
+      </a>
+    </li><li>
+      <a class="pg-marca" href="#ods-9" style="--pos:75.773%" title="Progreso significativo">
+        <span class="pg-rotulo">9. Industria, Innovación e Infraestructura <strong>2,58
+</strong><span class="sr-only">, Progreso significativo</span></span>
+        <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/9.png" alt="">
+      </a>
+    </li><li>
+      <a class="pg-marca" href="#ods-5" style="--pos:75.755%" title="Progreso significativo">
+        <span class="pg-rotulo">5. Igualdad de Género <strong>2,58
+</strong><span class="sr-only">, Progreso significativo</span></span>
+        <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/5.png" alt="">
+      </a>
+    </li><li>
+      <a class="pg-marca" href="#ods-15" style="--pos:75.451%" title="Progreso significativo">
+        <span class="pg-rotulo">15. Vida de Ecosistemas Terrestres <strong>2,55
+</strong><span class="sr-only">, Progreso significativo</span></span>
+        <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/15.png" alt="">
+      </a>
+    </li><li>
+      <a class="pg-marca" href="#ods-14" style="--pos:74.622%" title="Progreso moderado">
+        <span class="pg-rotulo">14. Vida Submarina <strong>2,46
+</strong><span class="sr-only">, Progreso moderado</span></span>
+        <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/14.png" alt="">
+      </a>
+    </li><li>
+      <a class="pg-marca" href="#ods-8" style="--pos:74.344%" title="Progreso moderado">
+        <span class="pg-rotulo">8. Trabajo decente y crecimiento económico <strong>2,43
+</strong><span class="sr-only">, Progreso moderado</span></span>
+        <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/8.png" alt="">
+      </a>
+    </li><li>
+      <a class="pg-marca" href="#ods-12" style="--pos:68.597%" title="Progreso moderado">
+        <span class="pg-rotulo">12. Producción y Consumo Responsables <strong>1,86
+</strong><span class="sr-only">, Progreso moderado</span></span>
+        <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/12.png" alt="">
+      </a>
+    </li><li>
+      <a class="pg-marca" href="#ods-2" style="--pos:66.698%" title="Progreso moderado">
+        <span class="pg-rotulo">2. Hambre Cero <strong>1,67
+</strong><span class="sr-only">, Progreso moderado</span></span>
+        <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/2.png" alt="">
+      </a>
+    </li><li>
+      <a class="pg-marca" href="#ods-11" style="--pos:64.964%" title="Progreso moderado">
+        <span class="pg-rotulo">11. Ciudades y comunidades sostenibles <strong>1,50
+</strong><span class="sr-only">, Progreso moderado</span></span>
+        <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/11.png" alt="">
+      </a>
+    </li><li>
+      <a class="pg-marca" href="#ods-1" style="--pos:63.998%" title="Progreso moderado">
+        <span class="pg-rotulo">1. Fin de la Pobreza <strong>1,40
+</strong><span class="sr-only">, Progreso moderado</span></span>
+        <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/1.png" alt="">
+      </a>
+    </li><li>
+      <a class="pg-marca" href="#ods-16" style="--pos:55.77%" title="Progreso moderado">
+        <span class="pg-rotulo">16. Paz, justicia e instituciones fuertes <strong>0,58
+</strong><span class="sr-only">, Progreso moderado</span></span>
+        <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/16.png" alt="">
+      </a>
+    </li><li>
+      <a class="pg-marca" href="#ods-10" style="--pos:51.081%" title="Estancamiento">
+        <span class="pg-rotulo">10. Reducción de las Desigualdades <strong>0,11
+</strong><span class="sr-only">, Estancamiento</span></span>
+        <img src="https://open-sdg.org/sdg-translations/assets/img/goals/es/10.png" alt="">
+      </a>
+    </li></ol>
 
   <h2>Progreso de metas <small>169 en total</small></h2>
   <span class="pg-reparto pg-grande"><span class="pg-barra"><span class="pg-tramo pg-retroceso_significativo" style="flex-grow:8" title="Retroceso significativo: 8"><span class="sr-only">Retroceso significativo: </span><span class="pg-signo" aria-hidden="true"></span>8</span><span class="pg-tramo pg-retroceso_moderado" style="flex-grow:8" title="Retroceso moderado o progreso insuficiente: 8"><span class="sr-only">Retroceso moderado o progreso insuficiente: </span><span class="pg-signo" aria-hidden="true"></span>8</span><span class="pg-tramo pg-estancamiento" style="flex-grow:9" title="Estancamiento: 9"><span class="sr-only">Estancamiento: </span><span class="pg-signo" aria-hidden="true"></span>9</span><span class="pg-tramo pg-moderado" style="flex-grow:13" title="Progreso moderado: 13"><span class="sr-only">Progreso moderado: </span><span class="pg-signo" aria-hidden="true"></span>13</span><span class="pg-tramo pg-significativo" style="flex-grow:50" title="Progreso significativo o meta alcanzada: 50"><span class="sr-only">Progreso significativo o meta alcanzada: </span><span class="pg-signo" aria-hidden="true"></span>50</span></span><span class="pg-sin-evaluar">81 sin evaluar</span></span>
@@ -3540,7 +3573,7 @@ var translations = {
   <ul class="pg-metodologia"><li><strong>Sucesos poco frecuentes.</strong> En algunas series con menos de 20 casos al año de media, como los homicidios, un solo año puede cambiar el resultado. Por eso se comparan los tres primeros años con los tres últimos. Si la diferencia puede deberse al azar (prueba de Poisson, 5 %), cuenta como estancamiento; si no, se puntúa con la media de esos años.</li><li><strong>Tasas de crecimiento.</strong> En series que ya son una tasa, como el crecimiento del PIB por habitante, se puntúa cuánto se ha crecido de media al año, no si el crecimiento se acelera o se frena.</li><li><strong>Valores casi perfectos.</strong> Si la meta de un porcentaje es llegar al 100 % (o al 99,9 %), se da por alcanzada desde el 99,5 %. Si es bajar a 0 % (o al 0,1 %), desde el 0,5 %.</li><li><strong>Asignación de las series.</strong> Cada serie se evalúa en el indicador de la ONU al que está asignada, aunque solo sea una aproximación. Por ejemplo, las brechas de género en el empleo cuentan en el 8.5.2, sobre desempleo.</li></ul>
   <p class="pg-nota">Elaborado por SADEI a partir de la metodología de Eustat.</p>
 </div>
-<script src="/indicadores-ods-asturias-pruebas/assets/js/progreso.js?v=20261223151450"></script>
+<script src="/indicadores-ods-asturias-pruebas/assets/js/progreso.js?v=20261223153048"></script>
 <footer role="contentinfo">
   <div class="container">
     <div class="row">
@@ -3602,12 +3635,12 @@ var translations = {
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Buscar';</script>
 
-<script src='/indicadores-ods-asturias-pruebas/assets/js/sdg.js?v=20261223151450'></script>
+<script src='/indicadores-ods-asturias-pruebas/assets/js/sdg.js?v=20261223153048'></script>
 
 
     
     
-    <script src="/indicadores-ods-asturias-pruebas/assets/js/custom.js?v=20261223151450"></script><script>
+    <script src="/indicadores-ods-asturias-pruebas/assets/js/custom.js?v=20261223153048"></script><script>
 $(function() {
     if($('#indicatorData').length) {
       var domData = $('#indicatorData').data();

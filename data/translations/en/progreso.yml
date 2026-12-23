@@ -4,7 +4,7 @@ intro: This page summarises the progress of Asturias towards the Sustainable Dev
 ver_metodologia: See how progress is measured
 fecha: Date of results
 objetivos: Progress by goal
-objetivos_ayuda: The line from each icon points to the goal's score, from −5 (deterioration) to +5 (progress). Select an icon to see its targets and indicators.
+objetivos_ayuda: Goals are ordered from most to least progress. Each icon is placed at its score, from −5 (deterioration) to +5 (progress). Select a goal to see its targets and indicators.
 metas: Progress of targets
 indicadores: Progress of indicators
 detalle: Detail by goal
