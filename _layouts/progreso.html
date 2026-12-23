@@ -54,7 +54,7 @@
       <span class="pg-resumen">
         <span class="pg-nombre">{{ o.ods }}. {{ clave | t }}</span>
         {% include components/progreso/estado.html grupo=o.grupo %}
-        <span class="pg-nota">{{ "progreso.puntuacion" | t }}: {% assign x = o.puntuacion | round: 2 %}{% if page.language == "es" %}{{ x | replace: ".", "," }}{% else %}{{ x }}{% endif %} · {{ o.metas_evaluadas }} {{ "progreso.de" | t }} {{ o.metas_totales }} {{ "progreso.metas_evaluadas" | t }}</span>
+        <span class="pg-nota">{{ "progreso.puntuacion" | t }}: {% include components/progreso/puntuacion.html valor=o.puntuacion %} · {{ o.metas_evaluadas }} {{ "progreso.de" | t }} {{ o.metas_totales }} {{ "progreso.metas_evaluadas" | t }}</span>
         {% include components/progreso/barra.html filas=metas %}
       </span>
     </summary>
