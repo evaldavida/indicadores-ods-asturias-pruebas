@@ -1,11 +1,21 @@
-{%- comment -%} Barra apilada. Parámetros: filas, tamano (grande o nada) {%- endcomment -%}
-{%- assign orden = "significativo,moderado,estancamiento,retroceso_moderado,retroceso_significativo,no_evaluable,sin_datos,no_aplicable" | split: "," -%}
-<div class="pg-barra {{ include.tamano }}">
+{%- comment -%}
+Barra de lo evaluado, de retroceso (izquierda) a progreso (derecha). Lo que no
+se ha evaluado se indica aparte, sin distinguir el motivo.
+Parámetros: filas, tamano (pg-grande o nada), solo_barra (si, para no poner el recuento)
+{%- endcomment -%}
+{%- assign orden = "retroceso_significativo,retroceso_moderado,estancamiento,moderado,significativo" | split: "," -%}
+{%- assign evaluadas = 0 -%}
+<span class="pg-reparto {{ include.tamano }}"><span class="pg-barra">
 {%- for g in orden -%}
   {%- assign n = include.filas | where: "grupo", g | size -%}
   {%- if n > 0 -%}
+  {%- assign evaluadas = evaluadas | plus: n -%}
   {%- assign clave = "progreso." | append: g -%}
-  <span class="pg-tramo pg-{{ g }}" style="flex-grow:{{ n }}" title="{{ clave | t }}: {{ n }}"><span class="sr-only">{{ clave | t }}: </span>{{ n }}</span>
+  <span class="pg-tramo pg-{{ g }}" style="flex-grow:{{ n }}" title="{{ clave | t }}: {{ n }}"><span class="sr-only">{{ clave | t }}: </span><span class="pg-signo" aria-hidden="true"></span>{{ n }}</span>
   {%- endif -%}
 {%- endfor -%}
-</div>
+</span>
+{%- if include.solo_barra != "si" -%}
+  <span class="pg-sin-evaluar">{{ include.filas.size | minus: evaluadas }} {{ "progreso.sin_evaluar" | t | downcase }}</span>
+{%- endif -%}
+</span>

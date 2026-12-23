@@ -1,0 +1,10 @@
+{%- comment -%} Leyenda única de la página: queda fija arriba al desplazarse {%- endcomment -%}
+{%- assign orden = "retroceso_significativo,retroceso_moderado,estancamiento,moderado,significativo" | split: "," -%}
+<ul class="pg-leyenda" aria-label="{{ 'progreso.leyenda' | t }}">
+{%- for g in orden -%}
+  {%- assign corto = "progreso.corto." | append: g -%}
+  {%- assign matiz = "progreso.matiz." | append: g -%}
+  {%- assign texto_matiz = matiz | t -%}
+  <li><span class="pg-tono pg-{{ g }}"><span class="pg-signo" aria-hidden="true"></span></span><span class="pg-leyenda-texto">{{ corto | t }}{% if texto_matiz != matiz %} <span class="pg-matiz">{{ texto_matiz }}</span>{% endif %}</span></li>
+{%- endfor -%}
+</ul>

@@ -1,0 +1,53 @@
+{%- comment -%} Una meta con sus indicadores y series. Parámetro: meta {%- endcomment -%}
+{%- assign m = include.meta -%}
+{%- assign evaluados = "retroceso_significativo,retroceso_moderado,estancamiento,moderado,significativo" | split: "," -%}
+{%- assign clave = m.meta | replace: ".", "-" | prepend: "global_targets." | append: "-title" -%}
+<div class="pg-meta">
+  <div class="pg-fila">
+    <h3>{{ "progreso.meta" | t }} {{ m.meta }}</h3>
+    <p>{{ clave | t }}</p>
+    {% include components/progreso/estado.html grupo=m.grupo %}
+  </div>
+  {%- assign indicadores = p.indicadores | where: "meta", m.meta -%}
+  {%- for i in indicadores -%}
+  {%- assign clave = i.indicador | replace: ".", "-" | prepend: "global_indicators." | append: "-title" -%}
+  {%- assign titulo = clave | t -%}
+  {%- if titulo == clave -%}{%- assign titulo = i.nombre -%}{%- endif -%}
+  <div class="pg-fila pg-indicador{% unless evaluados contains i.grupo %} pg-apagado{% endunless %}">
+    <h4>{{ i.indicador }}</h4>
+    <div>
+      <p>{{ titulo }}</p>
+      {%- assign series = p.subindicadores | where: "indicador", i.indicador -%}
+      {%- if series.size > 0 -%}
+      <ul>
+        {%- for s in series -%}
+        {%- assign slug = s.codigo | replace: ".", "-" -%}
+        {%- assign clave = slug | prepend: "regional_indicators." | append: "-title" -%}
+        {%- assign nombre = clave | t -%}
+        {%- if nombre == clave -%}
+          {%- assign clave = slug | prepend: "progreso.nombres." -%}
+          {%- assign nombre = clave | t -%}
+          {%- if nombre == clave -%}{%- assign nombre = s.nombre -%}{%- endif -%}
+        {%- endif -%}
+        {%- if evaluados contains s.grupo -%}
+          {%- assign estado = "progreso." | append: s.grupo | t -%}
+          {%- assign color = "pg-" | append: s.grupo -%}
+        {%- else -%}
+          {%- assign estado = "progreso.sin_evaluar" | t -%}
+          {%- assign color = "pg-vacio" -%}
+        {%- endif -%}
+        <li><span class="pg-color {{ color }}"><span class="pg-signo" aria-hidden="true"></span></span>
+          <span>{{ s.codigo }} {% if meta_web[slug] %}<a href="{{ page.baseurl }}{{ slug }}">{{ nombre }}</a>{% else %}{{ nombre }}{% endif %}
+          <span class="pg-nota">{{ estado }}{% if s.anio_base and s.anio_base != "" and s.anio_ultimo and s.anio_ultimo != "" %}, {{ s.anio_base }}-{{ s.anio_ultimo }}{% endif %}
+          {%- unless meta_web[slug] %} · {% if s.derivada == "si" %}{{ "progreso.serie_derivada" | t }}{% else %}{{ "progreso.serie_no_publicada" | t }}{% endif %}{% endunless %}</span>
+          {%- assign avisos = s.avisos | split: " " -%}
+          {%- for a in avisos -%}{%- assign clave = "progreso.avisos." | append: a -%}<span class="pg-nota pg-aviso">{{ clave | t }}</span>{%- endfor -%}
+          </span></li>
+        {%- endfor -%}
+      </ul>
+      {%- endif -%}
+    </div>
+    {% include components/progreso/estado.html grupo=i.grupo %}
+  </div>
+  {%- endfor -%}
+</div>
