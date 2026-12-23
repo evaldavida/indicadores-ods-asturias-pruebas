@@ -25,17 +25,22 @@
 .pg-leyenda-texto { display: block; text-align: center; padding: 4px 4px 0; }
 .pg-matiz { color: #595959; }
 
-/* Escala de los 17 objetivos */
-.pg-escala-zona { display: flow-root; padding: 0 40px; }
-.pg-escala { position: relative; z-index: 0; height: 44px; border-radius: 4px;
+/* Escala de los 17 objetivos. progreso.js coloca los iconos y dibuja las líneas. */
+.pg-escala-zona { position: relative; z-index: 0; margin: 16px 0 0; }
+.pg-escala { position: absolute; left: var(--margen, 40px); right: var(--margen, 40px); height: 44px; border-radius: 4px;
   background: linear-gradient(to right, #cf334e 25%, #ff7f27 25% 47.5%, #fec329 47.5% 52.5%, #b3d37a 52.5% 75%, #45ba80 75%); }
-.pg-marca { position: absolute; top: 0; width: 0; height: 44px; }
-.pg-marca::before { content: ""; z-index: 1; position: absolute; left: -1px; width: 2px; background: #333;
-  top: var(--desde, 0); height: var(--largo, 44px); }
-.pg-marca img { position: absolute; z-index: 2; left: calc(var(--lado, 64px) / -2); top: var(--icono, 50px);
-  width: var(--lado, 64px); height: var(--lado, 64px); max-width: none; border: 2px solid #fff; border-radius: 4px; }
-.pg-marca:hover img, .pg-marca:focus img { border-color: #222; }
-.pg-marca:hover, .pg-marca:focus { z-index: 5; }
+.pg-lineas { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; }
+.pg-lineas path { fill: none; stroke: #333; stroke-width: 1.5; }
+.pg-lineas circle { fill: #333; }
+.pg-marca, .pg-marca:hover, .pg-marca:focus { text-decoration: none; }
+.pg-marca { position: absolute; display: block; }
+.pg-marca img { display: block; width: 100%; height: 100%; border-radius: 3px; }
+.pg-marca:hover, .pg-marca:focus { outline: 3px solid #1a1a1a; outline-offset: 1px; z-index: 5; }
+/* En pantallas estrechas el icono no se lee: se usa el número con el color del objetivo. */
+.pg-numero { display: none; height: 100%; align-items: center; justify-content: center; border-radius: 3px; color: #fff; font-size: 17px; font-weight: bold; }
+.pg-numero-oscuro { color: #1a1a1a; }
+.pg-solo-numero .pg-marca img { position: absolute; left: 0; top: 0; opacity: 0; }
+.pg-solo-numero .pg-numero { display: flex; }
 
 /* Barras de reparto */
 .pg-reparto { display: flex; align-items: center; gap: 6px 16px; width: 100%; }
@@ -97,7 +102,6 @@
   .pg-tono { height: 18px; line-height: 18px; font-size: 10px; }
   .pg-leyenda-texto { padding: 3px 0 0; }
   .pg-matiz { display: none; }
-  .pg-escala-zona { padding: 0 24px; }
   .pg-grande { flex-wrap: wrap; }
   .pg-grande .pg-barra { flex-basis: 100%; }
   .pg-objetivo > summary { gap: 10px; }
@@ -124,4 +128,5 @@ body.contrast-high .progreso .pg-nota, body.contrast-high .progreso .pg-matiz, b
 body.contrast-high .progreso .pg-apagado, body.contrast-high .progreso .pg-apagado p, body.contrast-high .progreso .pg-resto > summary, body.contrast-high .progreso h2 small { color: #fff; }
 body.contrast-high .progreso .pg-retroceso_moderado, body.contrast-high .progreso .pg-estancamiento, body.contrast-high .progreso .pg-moderado,
 body.contrast-high .progreso .pg-significativo, body.contrast-high .progreso :not(.pg-retroceso_significativo) > .pg-signo { color: #000; }
-body.contrast-high .pg-marca::before { background: #fff; }
+body.contrast-high .pg-lineas path { stroke: #fff; }
+body.contrast-high .pg-marca:hover, body.contrast-high .pg-marca:focus { outline-color: #fff; }
