@@ -14,19 +14,20 @@
 
   <h2>{{ "progreso.objetivos" | t }}</h2>
   <p>{{ "progreso.objetivos_ayuda" | t }}</p>
-  <div class="pg-escala-zona">
-    <div class="pg-escala" id="pg-escala">
-      {%- for o in p.objetivos -%}
-      {%- if o.puntuacion and o.puntuacion != "" -%}
-      {%- assign clave = "global_goals." | append: o.ods | append: "-short" -%}
-      {%- assign estado = "progreso." | append: o.grupo -%}
-      {%- assign pos = o.puntuacion | plus: 5 | times: 10 -%}
-      <a class="pg-marca" href="#ods-{{ o.ods }}" style="left:{{ pos }}%" title="{{ clave | t }}: {{ estado | t }}">
-        <img src="{{ site.goal_image_base }}/{{ page.language }}/{{ o.ods }}.png" alt="{{ 'progreso.objetivo' | t }} {{ o.ods }}, {{ clave | t }}: {{ estado | t }}">
-      </a>
-      {%- endif -%}
-      {%- endfor -%}
-    </div>
+  {%- assign colores = "#E5243B,#DDA63A,#4C9F38,#C5192D,#FF3A21,#26BDE2,#FCC30B,#A21942,#FD6925,#DD1367,#FD9D24,#BF8B2E,#3F7E44,#0A97D9,#56C02B,#00689D,#19486A" | split: "," -%}
+  {%- assign claros = "2,6,7,9,11,12,15" | split: "," %}
+  <div class="pg-escala-zona" id="pg-escala">
+    <div class="pg-escala"></div>
+    {%- for o in p.objetivos -%}
+    {%- if o.puntuacion and o.puntuacion != "" -%}
+    {%- assign clave = "global_goals." | append: o.ods | append: "-short" -%}
+    {%- assign estado = "progreso.corto." | append: o.grupo -%}
+    <a class="pg-marca" href="#ods-{{ o.ods }}" data-puntuacion="{{ o.puntuacion }}" title="{{ o.ods }}. {{ clave | t }}: {{ estado | t }} ({% include components/progreso/puntuacion.html valor=o.puntuacion %})">
+      <img src="{{ site.goal_image_base }}/{{ page.language }}/{{ o.ods }}.png" alt="{{ 'progreso.objetivo' | t }} {{ o.ods }}, {{ clave | t }}: {{ estado | t }}">
+      <span class="pg-numero{% if claros contains o.ods %} pg-numero-oscuro{% endif %}" style="background:{{ colores[forloop.index0] }}" aria-hidden="true">{{ o.ods }}</span>
+    </a>
+    {%- endif -%}
+    {%- endfor -%}
   </div>
 
   <h2>{{ "progreso.metas" | t }} <small>{{ p.metas.size }} {{ "progreso.total" | t }}</small></h2>
