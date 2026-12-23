@@ -14,21 +14,22 @@
 
   <h2>{{ "progreso.objetivos" | t }}</h2>
   <p>{{ "progreso.objetivos_ayuda" | t }}</p>
-  {%- assign colores = "#E5243B,#DDA63A,#4C9F38,#C5192D,#FF3A21,#26BDE2,#FCC30B,#A21942,#FD6925,#DD1367,#FD9D24,#BF8B2E,#3F7E44,#0A97D9,#56C02B,#00689D,#19486A" | split: "," -%}
-  {%- assign claros = "2,6,7,9,11,12,15" | split: "," %}
-  <div class="pg-escala-zona" id="pg-escala">
-    <div class="pg-escala"></div>
-    {%- for o in p.objetivos -%}
+  <ol class="pg-orden">
+    {%- assign ordenados = p.objetivos | sort: "puesto" -%}
+    {%- for o in ordenados -%}
     {%- if o.puntuacion and o.puntuacion != "" -%}
     {%- assign clave = "global_goals." | append: o.ods | append: "-short" -%}
-    {%- assign estado = "progreso.corto." | append: o.grupo -%}
-    <a class="pg-marca" href="#ods-{{ o.ods }}" data-puntuacion="{{ o.puntuacion }}" title="{{ o.ods }}. {{ clave | t }}: {{ estado | t }} ({% include components/progreso/puntuacion.html valor=o.puntuacion %})">
-      <img src="{{ site.goal_image_base }}/{{ page.language }}/{{ o.ods }}.png" alt="{{ 'progreso.objetivo' | t }} {{ o.ods }}, {{ clave | t }}: {{ estado | t }}">
-      <span class="pg-numero{% if claros contains o.ods %} pg-numero-oscuro{% endif %}" style="background:{{ colores[forloop.index0] }}" aria-hidden="true">{{ o.ods }}</span>
-    </a>
+    {%- assign nivel = "progreso.corto." | append: o.grupo -%}
+    {%- assign pos = o.puntuacion | plus: 5 | times: 10 -%}
+    <li>
+      <a class="pg-marca{% if pos < 50 %} pg-marca-izquierda{% endif %}" href="#ods-{{ o.ods }}" style="--pos:{{ pos }}%" title="{{ nivel | t }}">
+        <span class="pg-rotulo">{{ o.ods }}. {{ clave | t }} <strong>{% include components/progreso/puntuacion.html valor=o.puntuacion %}</strong><span class="sr-only">, {{ nivel | t }}</span></span>
+        <img src="{{ site.goal_image_base }}/{{ page.language }}/{{ o.ods }}.png" alt="">
+      </a>
+    </li>
     {%- endif -%}
     {%- endfor -%}
-  </div>
+  </ol>
 
   <h2>{{ "progreso.metas" | t }} <small>{{ p.metas.size }} {{ "progreso.total" | t }}</small></h2>
   {% include components/progreso/barra.html filas=p.metas tamano="pg-grande" %}

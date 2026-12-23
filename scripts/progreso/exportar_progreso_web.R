@@ -60,7 +60,9 @@ guardar(data.frame(fecha = format(fecha, "%Y-%m-%d")), "informacion")
 
 o <- leer("objetivos")
 guardar(data.frame(ods = o$ods, puntuacion = num(o$puntuacion), grupo = agrupar(o$categoria),
-                   metas_evaluadas = o$metas_evaluadas, metas_totales = o$metas_totales), "objetivos")
+                   metas_evaluadas = o$metas_evaluadas, metas_totales = o$metas_totales,
+                   # Puesto de más a menos progreso, con dos cifras para que la web pueda ordenar.
+                   puesto = sprintf("%02d", rank(-num(o$puntuacion), ties.method = "first"))), "objetivos")
 
 m <- leer("metas")
 guardar(data.frame(meta = m$meta, ods = m$ods, puntuacion = num(m$puntuacion),
