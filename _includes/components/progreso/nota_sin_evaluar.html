@@ -1,0 +1,27 @@
+{%- comment -%}
+Nota que explica cuántas metas o indicadores no se evalúan y por qué. Las cifras
+salen de los datos. Parámetros: filas, evaluadas, lista (metas o indicadores)
+{%- endcomment -%}
+{%- assign textos = site.data.translations[page.language].progreso.nota_sin_evaluar[include.lista] -%}
+{%- assign motivos = "sin_datos,no_evaluable,no_aplicable" | split: "," -%}
+{%- assign pendientes = include.filas.size | minus: include.evaluadas -%}
+<div class="pg-lista pg-nota-sin-evaluar" id="lista-{{ include.lista }}-sin_evaluar" hidden>
+  <h3>{{ textos.titulo }}</h3>
+  <p>{{ textos.intro | replace: "%total", include.filas.size | replace: "%evaluadas", include.evaluadas | replace: "%pendientes", pendientes }}</p>
+  {%- for motivo in motivos -%}
+  {%- assign filas_motivo = include.filas | where: "grupo", motivo -%}
+  {%- if filas_motivo.size > 0 -%}
+  <div class="pg-motivo">
+    <strong class="pg-motivo-numero">{{ filas_motivo.size }}</strong>
+    <div>
+      <p><strong>{{ textos[motivo].nombre }}.</strong> {{ textos[motivo].texto }}</p>
+      <details>
+        <summary>{{ textos.ver }}</summary>
+        {% include components/progreso/filas.html filas=filas_motivo lista=include.lista %}
+      </details>
+    </div>
+  </div>
+  {%- endif -%}
+  {%- endfor -%}
+  <p>{{ textos.efecto }}</p>
+</div>

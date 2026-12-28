@@ -1,8 +1,8 @@
 {%- comment -%}
 Barra de lo evaluado, de retroceso (izquierda) a progreso (derecha). Lo que no
-se ha evaluado se indica aparte, sin distinguir el motivo.
-Parámetros: filas, tamano (pg-grande o nada), solo_barra (si, para no poner el recuento),
-lista (metas o indicadores, para que al pulsar un tramo se vea lo que contiene)
+se ha evaluado se explica en una nota aparte.
+Parámetros: filas, tamano (pg-grande o nada), lista (metas o indicadores, para que
+al pulsar un tramo se vea lo que contiene; sin ella solo se dibuja la barra)
 {%- endcomment -%}
 {%- assign orden = "retroceso_significativo,retroceso_moderado,estancamiento,moderado,significativo" | split: "," -%}
 {%- assign evaluadas = 0 -%}
@@ -16,8 +16,9 @@ lista (metas o indicadores, para que al pulsar un tramo se vea lo que contiene)
   {%- endif -%}
 {%- endfor -%}
 </span>
-{%- if include.solo_barra != "si" -%}
-  <{% if include.lista %}button type="button" aria-expanded="false" aria-controls="lista-{{ include.lista }}-sin_evaluar"{% else %}span{% endif %} class="pg-sin-evaluar">{{ include.filas.size | minus: evaluadas }} {{ "progreso.sin_evaluar" | t | downcase }}</{% if include.lista %}button{% else %}span{% endif %}>
+{%- if include.lista -%}
+  {%- assign clave = "progreso.nota_sin_evaluar." | append: include.lista | append: ".titulo" -%}
+  <button type="button" class="pg-sin-evaluar" aria-expanded="false" aria-controls="lista-{{ include.lista }}-sin_evaluar"><span class="pg-info" aria-hidden="true">i</span><span>{{ clave | t }}</span></button>
 {%- endif -%}
 </span>
 {%- if include.lista -%}
@@ -25,9 +26,5 @@ lista (metas o indicadores, para que al pulsar un tramo se vea lo que contiene)
   {%- assign filas_grupo = include.filas | where: "grupo", g -%}
   {%- if filas_grupo.size > 0 -%}{% include components/progreso/lista.html filas=filas_grupo grupo=g lista=include.lista %}{%- endif -%}
 {%- endfor -%}
-{%- assign filas_grupo = "" | split: "" -%}
-{%- for f in include.filas -%}
-  {%- unless orden contains f.grupo -%}{%- assign filas_grupo = filas_grupo | push: f -%}{%- endunless -%}
-{%- endfor -%}
-{% include components/progreso/lista.html filas=filas_grupo grupo="sin_evaluar" lista=include.lista %}
+{% include components/progreso/nota_sin_evaluar.html filas=include.filas evaluadas=evaluadas lista=include.lista %}
 {%- endif -%}
