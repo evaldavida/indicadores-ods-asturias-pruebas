@@ -9,9 +9,9 @@
 # Requiere el paquete readxl (el mismo que usa calcular_progreso_ODS.R).
 
 args <- commandArgs(trailingOnly = TRUE)
-carpeta_calculo <- if (length(args) >= 1) args[1] else "C:/IA/Cumplimiento_ODS/procedimiento_progreso_ODS"
+carpeta_calculo <- if (length(args) >= 1) args[1] else "C:/IA/Progreso_ODS"
 carpeta_web     <- if (length(args) >= 2) args[2] else "data/progreso"
-configuracion   <- file.path(carpeta_calculo, "configuracion_progreso_ODS.xlsx")
+configuracion   <- file.path(carpeta_calculo, "configuracion.xlsx")
 
 # Los CSV están en UTF-8 y se leen y escriben así, sea cual sea la configuración del equipo.
 leer <- function(nombre) {
