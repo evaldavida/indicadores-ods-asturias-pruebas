@@ -6,7 +6,9 @@ fecha: Fecha de los resultados
 objetivos: Progreso de objetivos
 objetivos_ayuda: Los objetivos van ordenados de más a menos progreso. Cada icono está situado en su puntuación, de −5 (retroceso) a +5 (progreso). Pulse un objetivo para ver sus metas e indicadores.
 metas: Progreso de metas
+metas_ayuda: Pulse un tramo de la barra para ver las metas que contiene. Desde la lista puede ir al detalle de cada una.
 indicadores: Progreso de indicadores
+indicadores_ayuda: Pulse un tramo de la barra para ver los indicadores que contiene. Desde la lista puede ir al detalle de cada uno.
 detalle: Detalle por objetivo
 detalle_ayuda: Despliegue un objetivo para ver sus metas, sus indicadores y las series de Asturias que se han utilizado.
 objetivo: Objetivo
@@ -26,6 +28,9 @@ serie_no_publicada: serie no publicada en la web de indicadores
 serie_derivada: serie calculada a partir de otras
 puntos: puntos
 leyenda: Niveles de progreso
+lista:
+  metas: Metas
+  indicadores: Indicadores
 corto:
   retroceso_significativo: Retroceso significativo
   retroceso_moderado: Retroceso moderado
