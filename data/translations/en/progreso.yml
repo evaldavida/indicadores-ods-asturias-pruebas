@@ -6,7 +6,9 @@ fecha: Date of results
 objetivos: Progress by goal
 objetivos_ayuda: Goals are ordered from most to least progress. Each icon is placed at its score, from −5 (deterioration) to +5 (progress). Select a goal to see its targets and indicators.
 metas: Progress of targets
+metas_ayuda: Select a section of the bar to see the targets it contains. From the list you can go to the detail of each one.
 indicadores: Progress of indicators
+indicadores_ayuda: Select a section of the bar to see the indicators it contains. From the list you can go to the detail of each one.
 detalle: Detail by goal
 detalle_ayuda: Expand a goal to see its targets, indicators and the Asturian series used.
 objetivo: Goal
@@ -26,6 +28,9 @@ serie_no_publicada: series not published on the indicators website
 serie_derivada: series calculated from others
 puntos: points
 leyenda: Levels of progress
+lista:
+  metas: Targets
+  indicadores: Indicators
 corto:
   retroceso_significativo: Significant deterioration
   retroceso_moderado: Moderate deterioration
