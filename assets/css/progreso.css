@@ -66,11 +66,22 @@ button.pg-tramo:focus-visible { outline: 3px solid #1a1a1a; outline-offset: -4px
 .progreso button.pg-estancamiento:focus { background: #fec329 !important; color: #1a1a1a !important; }
 .progreso button.pg-moderado:focus { background: #b3d37a !important; color: #1a1a1a !important; }
 .progreso button.pg-significativo:focus { background: #45ba80 !important; color: #1a1a1a !important; }
-button.pg-sin-evaluar { background: none; text-decoration: underline; }
-button.pg-sin-evaluar[aria-expanded="true"] { font-weight: bold; }
+button.pg-sin-evaluar { display: flex; align-items: center; background: none; }
+button.pg-sin-evaluar > span:last-child { text-decoration: underline; }
+button.pg-sin-evaluar[aria-expanded="true"] { color: #1a1a1a; }
+button.pg-sin-evaluar[aria-expanded="true"] .pg-info { background: #1a1a1a; border-color: #1a1a1a; color: #fff; }
+.pg-info { flex: none; width: 18px; height: 18px; margin-right: 6px; border: 1px solid currentColor; border-radius: 50%; font: bold 12px/16px Georgia, serif; text-align: center; }
 .pg-lista { margin-top: 10px; padding: 14px 16px; border: 1px solid #ccc; border-radius: 4px; }
 .progreso .pg-lista h3 small { font-size: 14px; color: #595959; }
 .progreso .pg-lista h3 { display: flex; align-items: center; flex-wrap: wrap; gap: 0 6px; margin: 0 0 8px; font-size: 18px; }
+.pg-nota-sin-evaluar > p { max-width: 900px; margin: 0 0 8px; }
+.pg-motivo { display: flex; gap: 16px; padding: 10px 0; border-top: 1px solid #ddd; }
+.pg-motivo + p { border-top: 1px solid #ddd; padding-top: 10px; max-width: none; }
+.pg-motivo-numero { flex: 0 0 48px; font-size: 24px; line-height: 1.1; text-align: right; }
+.pg-motivo > div { flex: 1; min-width: 0; }
+.pg-motivo p { max-width: 820px; margin: 0 0 4px; }
+.pg-motivo summary { display: list-item; color: #595959; font-size: 14px; cursor: pointer; }
+.pg-motivo details ul { margin-top: 6px; }
 .pg-lista ul { columns: 2; column-gap: 32px; list-style: none; margin: 0; padding: 0; }
 .pg-lista li { break-inside: avoid; }
 .pg-lista a { display: flex; gap: 10px; padding: 5px 0; line-height: 1.4; }
@@ -139,6 +150,8 @@ button.pg-sin-evaluar[aria-expanded="true"] { font-weight: bold; }
   .pg-valor { left: calc(var(--pos) + var(--icono) / 2 + 4px); width: calc(var(--valor) - 4px); font-size: 17px; padding: 2px 0; }
   .pg-lista { padding: 12px; }
   .pg-lista ul { columns: 1; }
+  .pg-motivo { gap: 10px; }
+  .pg-motivo-numero { flex-basis: 38px; font-size: 20px; }
   .pg-grande { flex-wrap: wrap; }
   .pg-grande .pg-barra { flex-basis: 100%; }
   .pg-objetivo > summary { gap: 10px; }
@@ -162,8 +175,9 @@ button.pg-sin-evaluar[aria-expanded="true"] { font-weight: bold; }
 /* Contraste alto de Open SDG: fondo negro */
 body.contrast-high .pg-leyenda { background: #000; }
 body.contrast-high .progreso .pg-nota, body.contrast-high .progreso .pg-matiz, body.contrast-high .progreso .pg-sin-evaluar,
-body.contrast-high .progreso button.pg-sin-evaluar, body.contrast-high .progreso .pg-apagado, body.contrast-high .progreso .pg-apagado p, body.contrast-high .progreso .pg-resto > summary, body.contrast-high .progreso h2 small, body.contrast-high .progreso h3 small, body.contrast-high .progreso .pg-lista a span { color: #fff; }
+body.contrast-high .progreso button.pg-sin-evaluar, body.contrast-high .progreso .pg-motivo summary, body.contrast-high .progreso .pg-apagado, body.contrast-high .progreso .pg-apagado p, body.contrast-high .progreso .pg-resto > summary, body.contrast-high .progreso h2 small, body.contrast-high .progreso h3 small, body.contrast-high .progreso .pg-lista a span { color: #fff; }
 body.contrast-high .progreso .pg-retroceso_moderado, body.contrast-high .progreso .pg-estancamiento, body.contrast-high .progreso .pg-moderado,
 body.contrast-high .progreso .pg-significativo, body.contrast-high .progreso :not(.pg-retroceso_significativo) > .pg-signo { color: #000; }
 body.contrast-high .progreso .pg-marca, body.contrast-high .progreso .pg-marca span, body.contrast-high .progreso .pg-marca strong { color: #000; }
 body.contrast-high button.pg-tramo[aria-expanded="true"] { box-shadow: inset 0 -6px 0 #fff, inset 0 -8px 0 #000; }
+body.contrast-high .progreso button.pg-sin-evaluar[aria-expanded="true"] .pg-info { background: #fff; border-color: #fff; color: #000; }
