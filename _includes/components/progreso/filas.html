@@ -1,0 +1,18 @@
+{%- comment -%}
+Lista de metas o indicadores con enlace a su detalle.
+Parámetros: filas, lista (metas o indicadores)
+{%- endcomment -%}
+<ul>
+{%- for f in include.filas -%}
+  {%- if include.lista == "metas" -%}
+    {%- assign codigo = f.meta -%}{%- assign tipo = "global_targets." -%}{%- assign ancla = "meta-" -%}
+  {%- else -%}
+    {%- assign codigo = f.indicador -%}{%- assign tipo = "global_indicators." -%}{%- assign ancla = "indicador-" -%}
+  {%- endif -%}
+  {%- assign slug = codigo | replace: ".", "-" -%}
+  {%- assign clave = slug | prepend: tipo | append: "-title" -%}
+  {%- assign titulo = clave | t -%}
+  {%- if titulo == clave and f.nombre -%}{%- assign titulo = f.nombre -%}{%- endif -%}
+  <li><a href="#{{ ancla }}{{ slug }}"><strong>{{ codigo }}</strong> <span>{{ titulo }}</span></a></li>
+{%- endfor -%}
+</ul>
