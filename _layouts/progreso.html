@@ -23,8 +23,9 @@
     {%- assign pos = o.puntuacion | plus: 5 | times: 10 -%}
     <li>
       <a class="pg-marca{% if pos < 50 %} pg-marca-izquierda{% endif %}" href="#ods-{{ o.ods }}" style="--pos:{{ pos }}%" title="{{ nivel | t }}">
-        <span class="pg-rotulo">{{ o.ods }}. {{ clave | t }} <strong>{% include components/progreso/puntuacion.html valor=o.puntuacion %}</strong><span class="sr-only">, {{ nivel | t }}</span></span>
+        <span class="pg-rotulo">{{ o.ods }}. {{ clave | t }}</span>
         <img src="{{ site.goal_image_base }}/{{ page.language }}/{{ o.ods }}.png" alt="">
+        <strong class="pg-valor">{% include components/progreso/puntuacion.html valor=o.puntuacion %}</strong><span class="sr-only">, {{ nivel | t }}</span>
       </a>
     </li>
     {%- endif -%}
@@ -32,10 +33,12 @@
   </ol>
 
   <h2>{{ "progreso.metas" | t }} <small>{{ p.metas.size }} {{ "progreso.total" | t }}</small></h2>
-  {% include components/progreso/barra.html filas=p.metas tamano="pg-grande" %}
+  <p>{{ "progreso.metas_ayuda" | t }}</p>
+  {% include components/progreso/barra.html filas=p.metas tamano="pg-grande" lista="metas" %}
 
   <h2>{{ "progreso.indicadores" | t }} <small>{{ p.indicadores.size }} {{ "progreso.total" | t }}</small></h2>
-  {% include components/progreso/barra.html filas=p.indicadores tamano="pg-grande" %}
+  <p>{{ "progreso.indicadores_ayuda" | t }}</p>
+  {% include components/progreso/barra.html filas=p.indicadores tamano="pg-grande" lista="indicadores" %}
 
   <h2>{{ "progreso.detalle" | t }}</h2>
   <p>{{ "progreso.detalle_ayuda" | t }}</p>

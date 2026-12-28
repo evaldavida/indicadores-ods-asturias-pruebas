@@ -1,0 +1,23 @@
+{%- comment -%}
+Metas o indicadores de un nivel de progreso. Se muestra al pulsar su tramo de la barra.
+Parámetros: filas, grupo, lista (metas o indicadores)
+{%- endcomment -%}
+{%- assign clave = "progreso." | append: include.grupo -%}
+{%- assign clave_lista = "progreso.lista." | append: include.lista -%}
+<div class="pg-lista" id="lista-{{ include.lista }}-{{ include.grupo }}" hidden>
+  <h3><span class="pg-color {% if include.grupo == 'sin_evaluar' %}pg-vacio{% else %}pg-{{ include.grupo }}{% endif %}"><span class="pg-signo" aria-hidden="true"></span></span>{{ clave | t }} <small>{{ clave_lista | t }}: {{ include.filas.size }}</small></h3>
+  <ul>
+  {%- for f in include.filas -%}
+    {%- if include.lista == "metas" -%}
+      {%- assign codigo = f.meta -%}{%- assign tipo = "global_targets." -%}{%- assign ancla = "meta-" -%}
+    {%- else -%}
+      {%- assign codigo = f.indicador -%}{%- assign tipo = "global_indicators." -%}{%- assign ancla = "indicador-" -%}
+    {%- endif -%}
+    {%- assign slug = codigo | replace: ".", "-" -%}
+    {%- assign clave = slug | prepend: tipo | append: "-title" -%}
+    {%- assign titulo = clave | t -%}
+    {%- if titulo == clave and f.nombre -%}{%- assign titulo = f.nombre -%}{%- endif -%}
+    <li><a href="#{{ ancla }}{{ slug }}"><strong>{{ codigo }}</strong> <span>{{ titulo }}</span></a></li>
+  {%- endfor -%}
+  </ul>
+</div>
