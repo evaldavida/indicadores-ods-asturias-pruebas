@@ -44,7 +44,7 @@ nota_sin_evaluar:
       texto: There are data, but they cannot be used to measure progress. In some cases it is not clear whether an increase or a decrease is desirable, or Eustat does not assess them and its criterion is followed. In others there is only one year of data, or the series does not measure the same as the indicator.
     no_aplicable:
       nombre: Not applicable
-      texto: They refer to matters of States or international organisations, such as tariffs or voting rights, and are not meaningful for a region.
+      texto: Indicators defined at State level that are not meaningful at regional level.
     efecto: Indicators that are not assessed do not count in the averages. However, a target is also left unassessed if fewer than half of its indicators have a recent result, leaving aside those not applicable.
   metas:
     titulo: Targets not assessed
@@ -58,7 +58,7 @@ nota_sin_evaluar:
       texto: Fewer than half of their indicators have a result with data from 2021 or later, which is not enough to assess the target.
     no_aplicable:
       nombre: Not applicable
-      texto: All their indicators refer to matters of States or international organisations and are not meaningful for a region.
+      texto: Objectives defined at State level that are not meaningful at regional level.
     efecto: Targets that are not assessed do not count in the score of their goal.
 corto:
   retroceso_significativo: Significant deterioration
