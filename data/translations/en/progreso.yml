@@ -58,7 +58,7 @@ nota_sin_evaluar:
       texto: Fewer than half of their indicators have a result with data from 2021 or later, which is not enough to assess the target.
     no_aplicable:
       nombre: Not applicable
-      texto: Objectives defined at State level that are not meaningful at regional level.
+      texto: Targets defined at State level that are not meaningful at regional level.
     efecto: Targets that are not assessed do not count in the score of their goal.
 corto:
   retroceso_significativo: Significant deterioration
