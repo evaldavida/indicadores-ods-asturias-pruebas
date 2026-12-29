@@ -44,7 +44,7 @@ nota_sin_evaluar:
       texto: Hay datos, pero no sirven para medir el progreso. En unos casos no está claro si lo deseable es que suban o que bajen, o Eustat no los evalúa y se sigue su criterio. En otros solo hay un año con datos o la serie no mide lo mismo que el indicador.
     no_aplicable:
       nombre: No aplicables
-      texto: Se refieren a asuntos de los Estados o de organismos internacionales, como los aranceles o los derechos de voto, y no tienen sentido en una región.
+      texto: Indicadores definidos a nivel de Estado que no tienen sentido a nivel regional.
     efecto: Los indicadores sin evaluar no cuentan en las medias. Sin embargo, una meta también queda sin evaluar si tienen resultado reciente menos de la mitad de sus indicadores, sin contar los no aplicables.
   metas:
     titulo: Metas sin evaluar
@@ -58,7 +58,7 @@ nota_sin_evaluar:
       texto: Menos de la mitad de sus indicadores tienen resultado con datos de 2021 o posteriores, y no es suficiente para valorar la meta.
     no_aplicable:
       nombre: No aplicables
-      texto: Todos sus indicadores se refieren a asuntos de los Estados o de organismos internacionales y no tienen sentido en una región.
+      texto: Objetivos definidos a nivel de Estado que no tienen sentido a nivel regional.
     efecto: Las metas sin evaluar no cuentan en la puntuación de su objetivo.
 corto:
   retroceso_significativo: Retroceso significativo
