@@ -58,7 +58,7 @@ nota_sin_evaluar:
       texto: Menos de la mitad de sus indicadores tienen resultado con datos de 2021 o posteriores, y no es suficiente para valorar la meta.
     no_aplicable:
       nombre: No aplicables
-      texto: Objetivos definidos a nivel de Estado que no tienen sentido a nivel regional.
+      texto: Metas definidas a nivel de Estado que no tienen sentido a nivel regional.
     efecto: Las metas sin evaluar no cuentan en la puntuación de su objetivo.
 corto:
   retroceso_significativo: Retroceso significativo
